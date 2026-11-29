@@ -808,7 +808,7 @@ import image01 from "../images/IMG-20261027-WA0001(1).jpg";
 import image203 from "../images/IMG-20261124-WA0149.jpg";
 import image204 from "../images/IMG-20261124-WA0150.jpg";
 import image205 from "../images/IMG-20261124-WA0151.jpg";
-import image206 from "../images/IMG-20261124-WA0152.jpg";
+// import image206 from "../images/IMG-20261124-WA0152.jpg";
 import image207 from "../images/IMG-20261124-WA0153.jpg";
 import image208 from "../images/IMG-20261124-WA0154.jpg";
 import image209 from "../images/IMG-20261124-WA0155.jpg";
@@ -924,7 +924,8 @@ image183, image184, image185,
 // image193, image194, image195, image196, image197,
 // image198, image199, image200, image201,
 image202,
-image01, image203, image204, image205, image206,
+image01, image203, image204, image205, 
+// image206,
 image207, image208, image209, image210, image211,
 image212, image213, image214, image215, image216,
 image217, image218, image219, image220, image221,
@@ -1297,7 +1298,7 @@ const rows: Row[] = [
   // ["The book- Surrounded by bad bosses", "Books", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["The book- How To Win Friends and Influence People ", "Self-care Basics", 14000, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["The book- Finding me ", "Self-care Basics", 30800, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book-The Subtle Art of Not Giving A F*ck", "Self-care Basics", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
+  ["Fenty body wash", "Self-care Basics", 64000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Double-sided tabletop mirror", "Self-care Basics", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Press-on nails-12 pieces", "Self-care Basics", 4200, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Disposable Bath Towel", "Self-care Basics", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1357,12 +1358,12 @@ const rows: Row[] = [
     ["Polythene bag", "Masks", 2500, "terracotta,plant,pot", 12, "BESTSELLER"],
       ["Grape essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Coconut essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
-                ["Mango essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
+                // ["Mango essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Honey peach essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Green lime oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Spa solace fragrance diffuser", "Self-care Basics", 34800, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Room Spray", "Self-care Basics", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Honey peach essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Mango peach essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["AB Fragrant Disc", "Self-care Basics", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Kuxuan Fragrances - Vanilla Snake", "Self-care Basics", 11250, "journal,notebook,pen", 13, "BESTSELLER"],
