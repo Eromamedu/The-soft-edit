@@ -718,36 +718,36 @@ import image111 from "../images/IMG-20261121-WA0106.jpg";
 import image112 from "../images/IMG-20261121-WA0109.jpg";
 import image113 from "../images/IMG-20261121-WA0112.jpg";
 import image114 from "../images/IMG-20261121-WA0115.jpg";
-import image115 from "../images/IMG-20261121-WA0118.jpg";
-import image116 from "../images/IMG-20261121-WA0119.jpg";
-import image119 from "../images/IMG-20261121-WA0120.jpg";
-import image120 from "../images/IMG-20261121-WA0121.jpg";
-import image121 from "../images/IMG-20261121-WA0122.jpg";
-import image122 from "../images/IMG-20261121-WA0123.jpg";
-import image123 from "../images/IMG-20261121-WA0124.jpg";
-import image124 from "../images/IMG-20261121-WA0125.jpg";
-import image125 from "../images/IMG-20261121-WA0126.jpg";
-import image126 from "../images/IMG-20261121-WA0127.jpg";
-import image127 from "../images/IMG-20261121-WA0128.jpg";
-import image128 from "../images/IMG-20261121-WA0131.jpg";
-import image129 from "../images/IMG-20261121-WA0134.jpg";
-import image130 from "../images/IMG-20261121-WA0137.jpg";
+// import image115 from "../images/IMG-20261121-WA0118.jpg";
+// import image116 from "../images/IMG-20261121-WA0119.jpg";
+// import image119 from "../images/IMG-20261121-WA0120.jpg";
+// import image120 from "../images/IMG-20261121-WA0121.jpg";
+// import image121 from "../images/IMG-20261121-WA0122.jpg";
+// import image122 from "../images/IMG-20261121-WA0123.jpg";
+// import image123 from "../images/IMG-20261121-WA0124.jpg";
+// import image124 from "../images/IMG-20261121-WA0125.jpg";
+// import image125 from "../images/IMG-20261121-WA0126.jpg";
+// import image126 from "../images/IMG-20261121-WA0127.jpg";
+// import image127 from "../images/IMG-20261121-WA0128.jpg";
+// import image128 from "../images/IMG-20261121-WA0131.jpg";
+// import image129 from "../images/IMG-20261121-WA0134.jpg";
+// import image130 from "../images/IMG-20261121-WA0137.jpg";
 import image131 from "../images/IMG-20261121-WA0140.jpg";
 // import image132 from "../images/IMG-20261121-WA0143.jpg";
-import image133 from "../images/IMG-20261121-WA0146.jpg";
-import image134 from "../images/IMG-20261121-WA0149.jpg";
-import image135 from "../images/IMG-20261121-WA0152.jpg";
-import image136 from "../images/IMG-20261121-WA0155.jpg";
-import image137 from "../images/IMG-20261121-WA0158.jpg";
-import image138 from "../images/IMG-20261121-WA0161.jpg";
-import image139 from "../images/IMG-20261121-WA0164.jpg";
+// import image133 from "../images/IMG-20261121-WA0146.jpg";
+// import image134 from "../images/IMG-20261121-WA0149.jpg";
+// import image135 from "../images/IMG-20261121-WA0152.jpg";
+// import image136 from "../images/IMG-20261121-WA0155.jpg";
+// import image137 from "../images/IMG-20261121-WA0158.jpg";
+// import image138 from "../images/IMG-20261121-WA0161.jpg";
+// import image139 from "../images/IMG-20261121-WA0164.jpg";
 // import image140 from "../images/IMG-20261121-WA0167.jpg";
-import image141 from "../images/IMG-20261121-WA0170.jpg";
-import image142 from "../images/IMG-20261121-WA0173.jpg";
-import image143 from "../images/IMG-20261121-WA0176.jpg";
-import image144 from "../images/IMG-20261121-WA0179.jpg";
-import image145 from "../images/IMG-20261121-WA0182.jpg";
-import image146 from "../images/IMG-20261121-WA0185.jpg";
+// import image141 from "../images/IMG-20261121-WA0170.jpg";
+// import image142 from "../images/IMG-20261121-WA0173.jpg";
+// import image143 from "../images/IMG-20261121-WA0176.jpg";
+// import image144 from "../images/IMG-20261121-WA0179.jpg";
+// import image145 from "../images/IMG-20261121-WA0182.jpg";
+// import image146 from "../images/IMG-20261121-WA0185.jpg";
 import image147 from "../images/IMG-20261123-WA0026(1).jpg";
 import image148 from "../images/IMG-20261123-WA0027.jpg";
 import image149 from "../images/IMG-20261123-WA0031.jpg";
@@ -900,13 +900,17 @@ const PRODUCT_IMAGES: string[] = [
   image69, image97, image98, image99, image100,
   image101,image102,image103,image104,image105,
   image106, image107, image108, image109, image110,
-  image111, image112, image113, image114, image115,
-  image116, image119, image120, image121, image122,
-  image123, image124, image125, image126, image127,
-  image128, image129, image130, image13, 
-  image133, image134, image135, image136, image137,
-  image138, image139, image141, image142, image143, 
-  image144, image145, image146, image147,
+  image111, image112, image113, image114,
+  //  image115,
+  // image116, image119, image120, 
+  // image121, image122,image123, image124,
+  //  image125, image126, image127,
+  // image128, image129, image130,
+   image13, 
+  // image133, image134, image135, image136, image137,
+  // image138, image139, image141, image142, image143, 
+  // image144, image145, image146, 
+  image147,
 image148, image149, image150, image151, image152,
 image153, image154, image156, image157, image159,
 image158, image160, image161, image301, image162,
@@ -1263,34 +1267,34 @@ const rows: Row[] = [
   ["Iced Violet Home Fragrance", "Self-care Basics", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Splenda Fragrance", "Self-care Basics", 22000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Fragrant Disc", "Self-care Basics", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The  book- A parent's guide to youtube", "Books", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Washi Tape ", "Self-care Basics", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["The book- A parent's guide to pornography", "Self-care Basics", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- One minute devotion for girls ", "Books", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- 3-minute prayers for courageous girls" , "Books", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  [" The book- 3-minute prayers for brave boys", "Books", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- 3-minute devotion for girls", "Self-care Basics", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Bible devotion for boys", "Self-care Basics", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Hidden Potential", "Self-care Basics", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Bible devotion for girls", "Self-care Basics", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- The praying woman's devotional ", "Self-care Basics", 14600, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Power words", "Self-care Basics", 12600, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Moments with God for men", "Self-care Basics", 13600, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["The book-Walk by Faith", "Self-care Basics", 15500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Sketch book", "Self-care Basics", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The  book- A parent's guide to youtube", "Books", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Washi Tape ", "Self-care Basics", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["The book- A parent's guide to pornography", "Self-care Basics", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- One minute devotion for girls ", "Books", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- 3-minute prayers for courageous girls" , "Books", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
+  // [" The book- 3-minute prayers for brave boys", "Books", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- 3-minute devotion for girls", "Self-care Basics", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Bible devotion for boys", "Self-care Basics", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Hidden Potential", "Self-care Basics", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Bible devotion for girls", "Self-care Basics", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- The praying woman's devotional ", "Self-care Basics", 14600, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Power words", "Self-care Basics", 12600, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Moments with God for men", "Self-care Basics", 13600, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["The book-Walk by Faith", "Self-care Basics", 15500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Sketch book", "Self-care Basics", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Capri dolce vita", "Books", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Venice Italy", "Self-care Basics", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- He who promised is faithful", "Self-care Basics", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The Gift Bible- NLT", "Self-care Basics", 25000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Raising the complete child", "Self-care Basics", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Women's Devotional  & Study Bible", "Self-care Basics", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Surrounded by idiots", "Self-care Basics", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Surrounded by liars", "Self-care Basics", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- How Teens Win", "Self-care Basics", 16850, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Surrounded by bad bosses", "Books", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- How To Win Friends and Influence People ", "Self-care Basics", 14000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["The book- Finding me ", "Self-care Basics", 30800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Capri dolce vita", "Books", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Venice Italy", "Self-care Basics", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- He who promised is faithful", "Self-care Basics", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The Gift Bible- NLT", "Self-care Basics", 25000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Raising the complete child", "Self-care Basics", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Women's Devotional  & Study Bible", "Self-care Basics", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Surrounded by idiots", "Self-care Basics", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Surrounded by liars", "Self-care Basics", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- How Teens Win", "Self-care Basics", 16850, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Surrounded by bad bosses", "Books", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- How To Win Friends and Influence People ", "Self-care Basics", 14000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["The book- Finding me ", "Self-care Basics", 30800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["The book-The Subtle Art of Not Giving A F*ck", "Self-care Basics", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Double-sided tabletop mirror", "Self-care Basics", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Press-on nails-12 pieces", "Self-care Basics", 4200, "journal,notebook,pen", 13, "BESTSELLER"],
