@@ -788,22 +788,22 @@ import image182 from "../images/IMG-20261124-WA0028(1).jpg";
 import image183 from "../images/IMG-20261124-WA0029(1).jpg";
 import image184 from "../images/IMG-20261124-WA0030(1).jpg";
 import image185 from "../images/IMG-20261124-WA0031(1).jpg";
-import image186 from "../images/IMG-20261124-WA0032.jpg";
-import image187 from "../images/IMG-20261124-WA0033.jpg";
-import image188 from "../images/IMG-20261124-WA0034.jpg";
-import image189 from "../images/IMG-20261124-WA0035.jpg";
-import image190 from "../images/IMG-20261124-WA0036.jpg";
-import image191 from "../images/IMG-20261124-WA0037.jpg";
-import image192 from "../images/IMG-20261124-WA0038.jpg";
-import image193 from "../images/IMG-20261124-WA0039.jpg";
-import image194 from "../images/IMG-20261124-WA0040.jpg";
-import image195 from "../images/IMG-20261124-WA0041.jpg";
-import image196 from "../images/IMG-20261124-WA0042.jpg";
-import image197 from "../images/IMG-20261124-WA0043.jpg";
-import image198 from "../images/IMG-20261124-WA0044.jpg";
-import image199 from "../images/IMG-20261124-WA0045.jpg";
-import image200 from "../images/IMG-20261124-WA0046.jpg";
-import image201 from "../images/IMG-20261124-WA0047.jpg";
+// import image186 from "../images/IMG-20261124-WA0032.jpg";
+// import image187 from "../images/IMG-20261124-WA0033.jpg";
+// import image188 from "../images/IMG-20261124-WA0034.jpg";
+// import image189 from "../images/IMG-20261124-WA0035.jpg";
+// import image190 from "../images/IMG-20261124-WA0036.jpg";
+// import image191 from "../images/IMG-20261124-WA0037.jpg";
+// import image192 from "../images/IMG-20261124-WA0038.jpg";
+// import image193 from "../images/IMG-20261124-WA0039.jpg";
+// import image194 from "../images/IMG-20261124-WA0040.jpg";
+// import image195 from "../images/IMG-20261124-WA0041.jpg";
+// import image196 from "../images/IMG-20261124-WA0042.jpg";
+// import image197 from "../images/IMG-20261124-WA0043.jpg";
+// import image198 from "../images/IMG-20261124-WA0044.jpg";
+// import image199 from "../images/IMG-20261124-WA0045.jpg";
+// import image200 from "../images/IMG-20261124-WA0046.jpg";
+// import image201 from "../images/IMG-20261124-WA0047.jpg";
 import image01 from "../images/IMG-20261027-WA0001(1).jpg";
 import image203 from "../images/IMG-20261124-WA0149.jpg";
 import image204 from "../images/IMG-20261124-WA0150.jpg";
@@ -918,10 +918,12 @@ image163, image164, image165, image166, image167,
 image168, image169, image170, image171, image172,
 image173, image174, image175, image176, image177,
 image178, image179, image180, image181, image182,
-image183, image184, image185, image186, image187,
-image188, image189, image190, image191, image192,
-image193, image194, image195, image196, image197,
-image198, image199, image200, image201,image202,
+image183, image184, image185, 
+// image186, image187,
+// image188, image189, image190, image191, image192,
+// image193, image194, image195, image196, image197,
+// image198, image199, image200, image201,
+image202,
 image01, image203, image204, image205, image206,
 image207, image208, image209, image210, image211,
 image212, image213, image214, image215, image216,
@@ -1335,22 +1337,22 @@ const rows: Row[] = [
   ["Kingeyes makeup spray", "Self-care Basics", 1580, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Hair Ties", "Self-care Basics", 1500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Body scrub ", "Self-care Basics", 2200, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash", "Self-care Basics", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash", "Self-care Basics", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
   ["dishie serum", "Self-care Basics", 26900, "journal,notebook,pen", 13, "BESTSELLER"],
     ["Polythene bag", "Masks", 2500, "terracotta,plant,pot", 12, "BESTSELLER"],
       ["Grape essential oil", "Self-care Basics", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
