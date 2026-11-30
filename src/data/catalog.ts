@@ -857,28 +857,51 @@ import image251 from "../images/IMG-20261124-WA0197.jpg";
 import image252 from "../images/IMG-20261124-WA0198.jpg";
 import image253 from "../images/IMG-20261124-WA0199.jpg";
 import image254 from "../images/IMG-20261124-WA0200.jpg";
+import image255 from "../images/IMG-20261130-WA0063.jpg"
+import image256 from "../images/IMG-20261130-WA0064.jpg"
+import image257 from "../images/IMG-20261130-WA0065.jpg"
+import image258 from "../images/IMG-20261130-WA0066.jpg"
+import image259 from "../images/IMG-20261130-WA0067.jpg"
+import image260 from "../images/IMG-20261130-WA0068.jpg"
+// import image261 from "../images/IMG-20261130-WA0069.jpg"
+// import image262 from "../images/IMG-20261130-WA0070.jpg"
+import image263 from "../images/IMG-20261130-WA0071.jpg"
+import image264 from "../images/IMG-20261130-WA0072.jpg"
+import image265 from "../images/IMG-20261130-WA0073.jpg"
+import image266 from "../images/IMG-20261130-WA0074.jpg"
+import image267 from "../images/IMG-20261130-WA0075.jpg"
+import image268 from "../images/IMG-20261130-WA0076.jpg"
+import image269 from "../images/IMG-20261130-WA0077.jpg"
+import image270 from "../images/IMG-20261130-WA0078.jpg"
+import image271 from "../images/IMG-20261130-WA0079.jpg"
+import image272 from "../images/IMG-20261130-WA0080.jpg"
+import image273 from "../images/IMG-20261130-WA0081.jpg"
+import image274 from "../images/IMG-20261130-WA0082.jpg"
+import image275 from "../images/IMG-20261130-WA0083.jpg"
+import image276 from "../images/IMG-20261130-WA0084.jpg"
+import image277 from "../images/IMG-20261130-WA0085.jpg"
+import image278 from "../images/IMG-20261130-WA0086.jpg"
+import image279 from "../images/IMG-20261130-WA0087.jpg"
+import image280 from "../images/IMG-20261130-WA0088.jpg"
+import image281 from "../images/IMG-20261130-WA0089.jpg"
+import image282 from "../images/IMG-20261130-WA0090.jpg"
+import image283 from "../images/IMG-20261130-WA0091.jpg"
+import image284 from "../images/IMG-20261130-WA0092.jpg"
+import image285 from "../images/IMG-20261130-WA0093.jpg"
+import image286 from "../images/IMG-20261130-WA0094.jpg"
+import image287 from "../images/IMG-20261130-WA0095.jpg"
+import image288 from "../images/IMG-20261130-WA0096.jpg"
+import image289 from "../images/IMG-20261130-WA0097.jpg"
+import image290 from "../images/IMG-20261130-WA0098.jpg"
+import image291 from "../images/IMG-20261130-WA0099.jpg"
+import image292 from "../images/IMG-20261130-WA0100.jpg"
+import image293 from "../images/IMG-20261130-WA0101.jpg"
+import image294 from "../images/IMG-20261130-WA0102.jpg"
+// import image295 from "../images/IMG-20261130-WA0103.jpg"
+// import image255 from "../images/IMG-20261130-WA0063.jpg"
+// import image256 from "../images/IMG-20261130-WA0064.jpg"
 
-// import image203 from "../images/IMG-20261124-WA0149.jpg"
-// import image204 from "../images/IMG-20261124-WA0150.jpg"
 
-
-
-
-// import image154 from "../images/IMG-20261124-WA0001(1).jpg";
-// import image155 from "../images/IMG-20261123-WA0002(1).jpg";
-
-
-
-
-
-
-
-
-
-// import image123 from "../images/IMG-20261121-WA0124.jpg";
-
-// Same order as the rows below:
-// image01 = first product, image55 = The Soft Edit Books.
 const PRODUCT_IMAGES: string[] = [
    image02, image03, image04, image05,
   image06, image07, image08, image09, image10,
@@ -891,25 +914,13 @@ const PRODUCT_IMAGES: string[] = [
   image41, image42, image43, image44, image45,
   image46, image47, image48, image49, image50,
   image51,  image53, image54, image55,
-  image59,
-  image61, image62, image63,
-  image66, image68,   image75, 
-  // image76, image77, image78, image79, image80,
-  //  image84,
+  image59,image61, image62, image63, image66, image68,   image75, 
    image90,   image94, 
   image69, image97, image98, image99, image100,
   image101,image102,image103,image104,image105,
   image106, image107, image108, image109, image110,
-  image111, image112, image113, image114,
-  //  image115,
-  // image116, image119, image120, 
-  // image121, image122,image123, image124,
-  //  image125, image126, image127,
-  // image128, image129, image130,
-   image13, 
-  // image133, image134, image135, image136, image137,
-  // image138, image139, image141, image142, image143, 
-  // image144, image145, image146, 
+  image111, image112, image113, image114, 
+  image13, 
   image147,
 image148, image149, image150, image151, image152,
 image153, image154, image156, image157, image159,
@@ -919,10 +930,6 @@ image168, image169, image170, image171, image172,
 image173, image174, image175, image176, image177,
 image178, image179, image180, image181, image182,
 image183, image184, image185, 
-// image186, image187,
-// image188, image189, image190, image191, image192,
-// image193, image194, image195, image196, image197,
-// image198, image199, image200, image201,
 image202,
 image01, image203, image204, image205, 
 // image206,
@@ -935,7 +942,16 @@ image232, image233, image234, image235, image236,
 image237, image238, image239, image240, image241,
 image242, image243, image244, image245, image246,
 image247, image248, image249, image250, image251,
-image252, image253, image254,
+image252, image253, image254, image255, image256,
+image257, image258, image259, image260, image263, 
+image264, image265, image266,
+image267, image268, image269, image270, image271,
+image272, image273, image274, image275, image276,
+image277, image278, image279, image280, image281,
+image282, image283, image284, image285, image286,
+image287, image288, image289, image290, image291,
+image292, image293, image294
+// image252, image253, image254,
 // image01, image203, image204
   // image143, image144, image145, image146,
   
@@ -1270,34 +1286,6 @@ const rows: Row[] = [
   ["Iced Violet Home Fragrance", "Self-care Basics", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Splenda Fragrance", "Self-care Basics", 22000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Fragrant Disc", "Self-care Basics", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The  book- A parent's guide to youtube", "Books", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["Washi Tape ", "Self-care Basics", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
-    // ["The book- A parent's guide to pornography", "Self-care Basics", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- One minute devotion for girls ", "Books", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- 3-minute prayers for courageous girls" , "Books", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  // [" The book- 3-minute prayers for brave boys", "Books", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- 3-minute devotion for girls", "Self-care Basics", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Bible devotion for boys", "Self-care Basics", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["Hidden Potential", "Self-care Basics", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Bible devotion for girls", "Self-care Basics", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- The praying woman's devotional ", "Self-care Basics", 14600, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Power words", "Self-care Basics", 12600, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Moments with God for men", "Self-care Basics", 13600, "journal,notebook,pen", 13, "BESTSELLER"],
-    // ["The book-Walk by Faith", "Self-care Basics", 15500, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["Sketch book", "Self-care Basics", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Capri dolce vita", "Books", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Venice Italy", "Self-care Basics", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- He who promised is faithful", "Self-care Basics", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The Gift Bible- NLT", "Self-care Basics", 25000, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Raising the complete child", "Self-care Basics", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["Women's Devotional  & Study Bible", "Self-care Basics", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Surrounded by idiots", "Self-care Basics", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Surrounded by liars", "Self-care Basics", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- How Teens Win", "Self-care Basics", 16850, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Surrounded by bad bosses", "Books", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- How To Win Friends and Influence People ", "Self-care Basics", 14000, "journal,notebook,pen", 13, "BESTSELLER"],
-  // ["The book- Finding me ", "Self-care Basics", 30800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Fenty body wash", "Self-care Basics", 64000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Double-sided tabletop mirror", "Self-care Basics", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Press-on nails-12 pieces", "Self-care Basics", 4200, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1408,6 +1396,55 @@ const rows: Row[] = [
                         ["Nature EAU NABATI Oil Diffuser", "Self-care Basics", 24000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Cosmetic Box ", "Self-care Basics", 38700, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin Even Pigment Perfector Dual serum", "Self-care Basics", 53200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals kids", "Self-care Basics", 9900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Doris oat milk perfume body wash", "Self-care Basics", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Tila sunscreen", "Self-care Basics", 35000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["M Ria skin- coconut body", "Self-care Basics", 12300, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin oil gel", "Self-care Basics", 16500, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin Urea Repair ", "Self-care Basics", 31500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Auva Azelaic Acid", "Self-care Basics", 24150, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Laroche Posay  ", "Self-care Basics", 28450, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Abani body wash- Nutty berries", "Self-care Basics", 10500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Abani body wash- Vanilla crush", "Self-care Basics", 10500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals Coconut oil", "Self-care Basics", 10500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. teal probiotic balm ", "Self-care Basics", 10500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Niacinamide 10% Body wash", "Self-care Basics", 17200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Medicube collagen capsule cream", "Self-care Basics", 24800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Medicube kojic Acid pad", "Self-care Basics", 24900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals Magnesium spray", "Self-care Basics", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove oat milk & berry brulee sugar scrub ", "Self-care Basics", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals body wash probiotic lemon balm", "Self-care Basics", 9450, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Abani body lotion", "Self-care Basics", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals Restoration body lotion", "Self-care Basics", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove exfoliating body polish- Kiwi seeds & cool aloe scent ", "Self-care Basics", 16000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove exfoliating body scrub- Crushed lavender & coconut milk", "Self-care Basics", 16000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove exfoliating body scrub- Colloidal oat meal & colendula oil", "Self-care Basics", 16000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals Vitamin C ", "Self-care Basics", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals Magnesium spray- Minerals & Essential oils ", "Self-care Basics", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Cerave moisturizing cream", "Self-care Basics", 19350, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Boj Matte Sun", "Self-care Basics", 28500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin Photoaging control sun protection", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Anua Niacinamide 10 TX4", "Self-care Basics", 24150, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Beauty of Joseon", "Self-care Basics", 27000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Salicylic acid daily gentle cleanser", "Self-care Basics", 15200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Double brightening cream", "Self-care Basics", 19200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Cosrx Low PH gel cleanser", "Self-care Basics", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove body spray", "Self-care Basics", 5800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove body spray- advanced care", "Self-care Basics", 5800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Propolis light cream ", "Self-care Basics", 28000, "journal,notebook,pen", 13, "BESTSELLER"],
+                ["E45 Creame", "Self-care Basics", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Self-care Basics", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+
+
+
+
+        
         // ["Feminelle Body-wash ", "Self-care Basics", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
 
 
