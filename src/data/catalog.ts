@@ -676,7 +676,7 @@ import image55 from "../images/books.jpg";
 // import image67 from "../images/IMG-20261117-WA0038.jpg";
 // import image68 from "../images/IMG-20261117-WA0041.jpg";
 // import image69 from "../images/IMG-20261117-WA0044.jpg";
-import image202 from "../images/IMG-20261117-WA0047.jpg";
+// import image202 from "../images/IMG-20261117-WA0047.jpg";
 // import image71 from "../images/IMG-20261117-WA0051.jpg";
 // import image72 from "../images/IMG-20261117-WA0054.jpg";
 // import image73 from "../images/IMG-20261118-WA0001.jpg";
@@ -761,10 +761,10 @@ import image154 from "../images/IMG-20261124-WA0001(1).jpg";
 // import image155 from "../images/IMG-20261124-WA0002(1).jpg";
 import image156 from "../images/IMG-20261124-WA0002(1).jpg";
 import image157 from "../images/IMG-20261124-WA0003(1).jpg";
-import image159 from "../images/IMG-20261124-WA0005(1).jpg";
+// import image159 from "../images/IMG-20261124-WA0005(1).jpg";
 import image158 from "../images/IMG-20261124-WA0004(1).jpg";
 import image160 from "../images/IMG-20261124-WA0006(1).jpg";
-import image161 from "../images/IMG-20261124-WA0007(2).jpg";
+// import image161 from "../images/IMG-20261124-WA0007(2).jpg";
 import image301 from "../images/IMG-20261124-WA0007(2).jpg";
 import image162 from "../images/IMG-20261124-WA0008(1).jpg";
 import image163 from "../images/IMG-20261124-WA0009(1).jpg";
@@ -945,14 +945,14 @@ const PRODUCT_IMAGES: string[] = [
   // image111, image112, image113, image114, 
   image147,
 image148, image149, image150, image151, image152,
-image153, image154, image156, image157, image159,
-image158, image160, image161, image301, image162,
+image153, image154, image156, image157, 
+image158, image160, image301, image162,
 image163, image164, image165, image166, image167,
 image168, image169, image170, image171, image172,
 image173, image174, image175, image176, image177,
 image178, image179, image180, image181, image182,
-image183, image184, image185, 
-image202,
+image183, image184, image185,
+// image202,
 image01, image203, image204, image205, 
 // image206,
 image207, image208, image209, image210, image211,
@@ -1321,12 +1321,12 @@ const rows: Row[] = [
   ["Multi-function hanger with clips ", "Home Decor", 8700, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Loyd Cold Tea ", "Wellness & Pantry", 7500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Mokate Ice Frappe ", "Wellness & Pantry", 5000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Neck Pillow", "Accessories", 7800, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["Neck Pillow (Large)", "Accessories", 9200, "journal,notebook,pen", 13, "BESTSELLER"],
+  ["Neck Pillow (Large)", "Accessories", 9200, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["Neck Pillow (Large)", "Accessories", 9200, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Splenda Zero-calorie sweetener ", "Wellness & Pantry", 26000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["La Dolce Vita Wall art ", "Home Decor", 14000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Macrame wall mirror (small)", "Home Decor", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Macrame wall mirror (big)", "Home Decor", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Macrame wall mirror (big)", "Home Decor", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Fannest cleaning cloth ", "Home Decor", 4950, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Soap savers ", "Home Decor", 5900, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Makeup Remover (Cleansing towlettes) ", "Cleansers", 14366, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1367,7 +1367,7 @@ const rows: Row[] = [
   // ["Feminelle Body-wash ", "Body Wash", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Feminelle Body-wash ", "Body Wash", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Feminelle Body-wash ", "Body Wash", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["dishie serum", "Serums", 26900, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["dishie serum", "Serums", 26900, "journal,notebook,pen", 13, "BESTSELLER"],
     ["Polythene bag", "Accessories", 2500, "terracotta,plant,pot", 12, "BESTSELLER"],
       ["Grape essential oil", "Home Fragrance", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Coconut essential oil", "Home Fragrance", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
