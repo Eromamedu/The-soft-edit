@@ -909,6 +909,64 @@ import image302 from "../images/IMG-20261130-WA0116.jpg"
 // import image303 from "../images/IMG-20261130-WA0112.jpg"
 import image304 from "../images/IMG-20261124-WA0047.jpg"
 import image305 from "../images/IMG-20261130-WA0089.jpg"
+import image306 from "../images/IMG-20261201-WA0005.jpg"
+import image307 from "../images/IMG-20261201-WA0007.jpg"
+import image308 from "../images/IMG-20261201-WA0012.jpg"
+import image309 from "../images/IMG-20261201-WA0013.jpg"
+import image310 from "../images/IMG-20261201-WA0016.jpg"
+import image311 from "../images/IMG-20261201-WA0017.jpg"
+import image312 from "../images/IMG-20261201-WA0018.jpg"
+import image313 from "../images/IMG-20261201-WA0019.jpg"
+import image314 from "../images/IMG-20261201-WA0020.jpg"
+import image315 from "../images/IMG-20261201-WA0021.jpg"
+import image316 from "../images/IMG-20261201-WA0022.jpg"
+import image317 from "../images/IMG-20261201-WA0023.jpg"
+import image318 from "../images/IMG-20261201-WA0024.jpg"
+import image319 from "../images/IMG-20261201-WA0026.jpg"
+import image320 from "../images/IMG-20261201-WA0030.jpg"
+import image321 from "../images/IMG-20261201-WA0032.jpg"
+import image322 from "../images/IMG-20261201-WA0034.jpg"
+import image323 from "../images/IMG-20261201-WA0035.jpg"
+import image324 from "../images/IMG-20261201-WA0038.jpg"
+import image325 from "../images/IMG-20261201-WA0041.jpg"
+import image326 from "../images/IMG-20261201-WA0045.jpg"
+import image327 from "../images/IMG-20261201-WA0047.jpg"
+import image328 from "../images/IMG-20261201-WA0048.jpg"
+import image329 from "../images/IMG-20261201-WA0049.jpg"
+import image330 from "../images/IMG-20261201-WA0051.jpg"
+import image331 from "../images/IMG-20261201-WA0052.jpg"
+import image332 from "../images/IMG-20261201-WA0053.jpg"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // import image306 from "../images/IMG-20261130-WA0112.jpg"
 
 
@@ -936,7 +994,12 @@ image282, image283, image284, image285, image286,
 image287, image288, image289, image290, image291,
 image292, image293, image294, image295, image296,
 image297, image298, image299, image300, image302,
-image304, image305,
+image304, image305, image306, image307,image308,
+image309, image310, image311, image312, image313,
+image314, image315, image316, image317, image318,
+image319, image320, image321, image322, image323,
+image324, image325, image326, image327, image328,
+image329, image330, image331,
    image02, image03, image04, image05,
   image06, image07, image08, image09, image10,
   image11, image12, image14, image15,
@@ -1258,6 +1321,34 @@ const rows: Row[] = [
         ["Dr. Teals Probiotics Lemon", "Wellness & Pantry", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Kenco caramel latte", "Wellness & Pantry", 11500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Shea sugar scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Hollister Feelin Chill", "Bath & Body", 17395, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove Relaxing body wash", "Bath & Body", 8200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Gordani Gold", "Bath & Body", 9190, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove beauty cream bar", "Bath & Body", 11200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Acivelle Invisible fresh", "Bath & Body", 9190, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Feminelle smoothing shaving gel", "Bath & Body", 16790, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Glacier deodorant", "Bath & Body", 9190, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bodycology pink vanilla wish", "Bath & Body", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Seba med intimate wash", "Bath & Body", 15000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Activelle invisible fresh", "Bath & Body", 12990, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Oriflame feminelle moisturizing cream", "Bath & Body", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bobycon cherry blossom", "Bath & Body", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove moisturizing cream", "Bath & Body", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr Teals Aluminium-free deodorant", "Bath & Body", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Rixos ", "Bath & Body", 5300, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove- men care mineral powder", "Bath & Body", 7200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Tila cocoa butter", "Bath & Body", 16350, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["M RIA Skin coconut body lotion", "Bath & Body", 12300, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Lizara baby lotion", "Bath & Body", 12950, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Seba med- Repair lotion", "Bath & Body", 21000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove advanced care ", "Bath & Body", 5800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Sebamed - Skin care oil ", "Bath & Body", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dermafactory hair growth tonic", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Tila Cocoa butter", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Seba med- Olive cleansing bar soap", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Tila body wash", "Bath & Body", 19500, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Dr Teals Shea sugar scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+
   // Pots
   ["Stylpro Wavelength Masks", "Masks & Treatments", 247000, "ceramic,planter", 9],
   ["Cyro Rubber Mask", "Masks & Treatments", 36900, "stone,pot,plant", 7],
