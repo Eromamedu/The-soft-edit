@@ -751,7 +751,7 @@ import image55 from "../images/books.jpg";
 // import image145 from "../images/IMG-20261121-WA0182.jpg";
 // import image146 from "../images/IMG-20261121-WA0185.jpg";
 import image147 from "../images/IMG-20261123-WA0026(1).jpg";
-import image148 from "../images/IMG-20261123-WA0027.jpg";
+// import image148 from "../images/IMG-20261123-WA0027.jpg";
 import image149 from "../images/IMG-20261123-WA0031.jpg";
 import image150 from "../images/IMG-20261123-WA0038(1).jpg";
 import image151 from "../images/IMG-20261123-WA0039(1).jpg";
@@ -1018,7 +1018,8 @@ image329, image330, image331,
   // image106, image108, image109, image110,
   // image111, image112, image113, image114, 
   image147,
-image148, image149, image150, image151, image152,
+// image148, 
+image149, image150, image151, image152,
 image153, image154, image156, image157, 
 image158, image160, image301, image162,
 image163, image164, image165, image166, image167,
@@ -1332,10 +1333,10 @@ const rows: Row[] = [
         ["Seba med intimate wash", "Bath & Body", 15000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Activelle invisible fresh", "Bath & Body", 12990, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Oriflame feminelle moisturizing cream", "Bath & Body", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Bobycon cherry blossom", "Bath & Body", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Dove moisturizing cream", "Bath & Body", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Dr Teals Aluminium-free deodorant", "Bath & Body", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Rixos ", "Bath & Body", 5300, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove moisturizing cream", "Bath & Body", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bobycon cherry blossom", "Bath & Body", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Rixos", "Bath & Body", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr Teals Aluminium-free deodorant ", "Bath & Body", 5300, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove- men care mineral powder", "Bath & Body", 7200, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Tila cocoa butter", "Bath & Body", 16350, "journal,notebook,pen", 13, "BESTSELLER"],
         ["M RIA Skin coconut body lotion", "Bath & Body", 12300, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1455,7 +1456,7 @@ const rows: Row[] = [
   // ["Fragrant Disc", "Home Fragrance", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Fenty body wash", "Body Wash", 64000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Double-sided tabletop mirror", "Home Decor", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Press-on nails-12 pieces", "Makeup & Beauty Accessories", 4200, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Press-on nails-12 pieces", "Makeup & Beauty Accessories", 4200, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Disposable Bath Towel", "Bath & Body", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Twinings Strawberry & Raspberry Tea ", "Wellness & Pantry", 6400, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Finishing Bag", "Makeup & Beauty Accessories", 3900, "journal,notebook,pen", 13, "BESTSELLER"],
