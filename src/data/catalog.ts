@@ -619,7 +619,7 @@ import image09 from "../images/IMG-20261115-WA0021.jpg";
 import image10 from "../images/IMG-20261115-WA0022.jpg";
 import image11 from "../images/IMG-20261115-WA0023.jpg";
 import image12 from "../images/IMG-20261115-WA0024.jpg";
-import image13 from "../images/IMG-20261115-WA0025.jpg";
+// import image13 from "../images/IMG-20261115-WA0025.jpg";
 import image14 from "../images/IMG-20261115-WA0026.jpg";
 import image15 from "../images/IMG-20261115-WA0027.jpg";
 import image16 from "../images/IMG-20261115-WA0028.jpg";
@@ -665,23 +665,23 @@ import image55 from "../images/books.jpg";
 // import image56 from "../images/IMG-20261117-WA0004.jpg";
 // import image57 from "../images/IMG-20261117-WA0008.jpg";
 // import image58 from "../images/IMG-20261117-WA0011.jpg";
-import image59 from "../images/IMG-20261117-WA0014.jpg";
+// import image59 from "../images/IMG-20261117-WA0014.jpg";
 // import image60 from "../images/IMG-20261117-WA0016.jpg";
-import image61 from "../images/IMG-20261117-WA0020.jpg";
-import image62 from "../images/IMG-20261117-WA0022.jpg";
-import image63 from "../images/IMG-20261117-WA0025.jpg";
+// import image61 from "../images/IMG-20261117-WA0020.jpg";
+// import image62 from "../images/IMG-20261117-WA0022.jpg";
+// import image63 from "../images/IMG-20261117-WA0025.jpg";
 // import image64 from "../images/IMG-20261117-WA0028.jpg";
 // import image65 from "../images/IMG-20261117-WA0029.jpg";
-import image66 from "../images/IMG-20261117-WA0032.jpg";
+// import image66 from "../images/IMG-20261117-WA0032.jpg";
 // import image67 from "../images/IMG-20261117-WA0038.jpg";
-import image68 from "../images/IMG-20261117-WA0041.jpg";
-import image69 from "../images/IMG-20261117-WA0044.jpg";
+// import image68 from "../images/IMG-20261117-WA0041.jpg";
+// import image69 from "../images/IMG-20261117-WA0044.jpg";
 import image202 from "../images/IMG-20261117-WA0047.jpg";
 // import image71 from "../images/IMG-20261117-WA0051.jpg";
 // import image72 from "../images/IMG-20261117-WA0054.jpg";
 // import image73 from "../images/IMG-20261118-WA0001.jpg";
 // import image74 from "../images/IMG-20261118-WA0002.jpg";
-import image75 from "../images/IMG-20261118-WA0005.jpg";
+// import image75 from "../images/IMG-20261118-WA0005.jpg";
 // import image76 from "../images/IMG-20261118-WA0010.jpg";
 // import image77 from "../images/IMG-20261118-WA0015.jpg";
 // import image78 from "../images/IMG-20261118-WA0016.jpg";
@@ -696,30 +696,30 @@ import image75 from "../images/IMG-20261118-WA0005.jpg";
 // import image87 from "../images/IMG-20261121-WA0029.jpg";
 // import image88 from "../images/IMG-20261121-WA0032.jpg";
 // import image89 from "../images/IMG-20261121-WA0050.jpg";
-import image90 from "../images/IMG-20261121-WA0055.jpg";
+// import image90 from "../images/IMG-20261121-WA0055.jpg";
 // import image91 from "../images/IMG-20261121-WA0056.jpg";
 // import image92 from "../images/IMG-20261121-WA0058.jpg";
 // import image93 from "../images/IMG-20261121-WA0059.jpg";
-import image94 from "../images/IMG-20261121-WA0060.jpg";
+// import image94 from "../images/IMG-20261121-WA0060.jpg";
 // import image95 from "../images/IMG-20261121-WA0061.jpg";
-import image97 from "../images/IMG-20261121-WA0064.jpg";
-import image98 from "../images/IMG-20261124-WA0147.jpg";
-import image99 from "../images/IMG-20261121-WA0070.jpg";
-import image100 from "../images/IMG-20261121-WA0073.jpg";
-import image101 from "../images/IMG-20261121-WA0076.jpg";
-import image102 from "../images/IMG-20261121-WA0079.jpg";
-import image103 from "../images/IMG-20261121-WA0080.jpg";
-import image104 from "../images/IMG-20261121-WA0089.jpg";
-import image105 from "../images/IMG-20261121-WA0090.jpg";
-import image106 from "../images/IMG-20261121-WA0093.jpg";
+// import image97 from "../images/IMG-20261121-WA0064.jpg";
+// import image98 from "../images/IMG-20261124-WA0147.jpg";
+// import image99 from "../images/IMG-20261121-WA0070.jpg";
+// import image100 from "../images/IMG-20261121-WA0073.jpg";
+// import image101 from "../images/IMG-20261121-WA0076.jpg";
+// import image102 from "../images/IMG-20261121-WA0079.jpg";
+// import image103 from "../images/IMG-20261121-WA0080.jpg";
+// import image104 from "../images/IMG-20261121-WA0089.jpg";
+// import image105 from "../images/IMG-20261121-WA0090.jpg";
+// import image106 from "../images/IMG-20261121-WA0093.jpg";
 // import image107 from "../images/IMG-20261121-WA0094.jpg";
-import image108 from "../images/IMG-20261121-WA0097.jpg";
-import image109 from "../images/IMG-20261121-WA0100.jpg";
-import image110 from "../images/IMG-20261121-WA0105.jpg";
-import image111 from "../images/IMG-20261121-WA0106.jpg";
-import image112 from "../images/IMG-20261121-WA0109.jpg";
-import image113 from "../images/IMG-20261121-WA0112.jpg";
-import image114 from "../images/IMG-20261121-WA0115.jpg";
+// import image108 from "../images/IMG-20261121-WA0097.jpg";
+// import image109 from "../images/IMG-20261121-WA0100.jpg";
+// import image110 from "../images/IMG-20261121-WA0105.jpg";
+// import image111 from "../images/IMG-20261121-WA0106.jpg";
+// import image112 from "../images/IMG-20261121-WA0109.jpg";
+// import image113 from "../images/IMG-20261121-WA0112.jpg";
+// import image114 from "../images/IMG-20261121-WA0115.jpg";
 // import image115 from "../images/IMG-20261121-WA0118.jpg";
 // import image116 from "../images/IMG-20261121-WA0119.jpg";
 // import image119 from "../images/IMG-20261121-WA0120.jpg";
@@ -928,7 +928,7 @@ import image305 from "../images/IMG-20261130-WA0089.jpg"
 const PRODUCT_IMAGES: string[] = [
    image02, image03, image04, image05,
   image06, image07, image08, image09, image10,
-  image11, image12, image13, image14, image15,
+  image11, image12, image14, image15,
   image16, image17, image18, image19, image20,
   image21, image22, image23, image24, image25,
   image26, image27, image28, image29, image30,
@@ -937,13 +937,12 @@ const PRODUCT_IMAGES: string[] = [
   image41, image42, image43, image44, image45,
   image46, image47, image48, image49, image50,
   image51,  image53, image54, image55,
-  image59,image61, image62, image63, image66, image68,   image75, 
-   image90,   image94, 
-  image69, image97, image98, image99, image100,
-  image101,image102,image103,image104,image105,
-  image106, image108, image109, image110,
-  image111, image112, image113, image114, 
-  image13, 
+  // image59,image61, image62, image63, image66, image68,   image75, 
+  //  image90,   image94, 
+  // image69, image97, image98, image99, image100,
+  // image101,image102,image103,image104,image105,
+  // image106, image108, image109, image110,
+  // image111, image112, image113, image114, 
   image147,
 image148, image149, image150, image151, image152,
 image153, image154, image156, image157, image159,
@@ -1224,7 +1223,7 @@ const rows: Row[] = [
   ["Healthy Foot Cream", "Body Care", 18999, "canvas,tote,bag", 20],
 
   // Mirrors
-  ["Fenty Body Wash", "Body Wash", 64000, "arch,mirror,interior", 4, "THE EDIT"],
+  // ["Fenty Body Wash", "Body Wash", 64000, "arch,mirror,interior", 4, "THE EDIT"],
   ["Dr. Sam's Cleanser", "Cleansers", 53500, "round,mirror,gold", 6],
   ["Naturium Body Wash", "Body Wash", 48500, "wall,mirror,decor", 5],
   ["Rose Toes Footmask", "Masks & Treatments", 20800, "vanity,mirror,makeup", 16],
@@ -1284,35 +1283,35 @@ const rows: Row[] = [
 
   // Books
   ["The Soft Edit Journal", "Books & Journals", 14990 , "journal,book", 24, "NEW"],
-  ["Hair & body fragrance ", "Home Fragrance", 17395, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Whole body deodorant", "Bath & Body", 14900, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Hazel Cleanser", "Cleansers", 26900, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Mushy cleanser", "Cleansers", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Estrid Razor", "Self-care Accessories", 26500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["L'occitane Hand balm (cream flavour)", "Body Care", 79880, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["Rhode Lip treatment", "Lip Care", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-      ["Exfoliating Facial Towel ", "Bath & Body", 11000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Disposable Bath Towel", "Bath & Body", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["Bath Crystals", "Bath & Body", 18100, "journal,notebook,pen", 13, "BESTSELLER"],
-      ["Cottonelle", "Self-care Accessories", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Soy wax candle", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["Litbright Scented Candle", "Candles", 15300, "journal, notebook, pen", 13, "BESTSELLER"],
-  ["Citronella Outdoor candle ", "Candles", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Citronella Bucket candle ", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],  
-  ["Rose & Mysterious oud Scented candle", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Veyes natural aroma(Air Freshener) ", "Home Fragrance", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Flickering flame ", "Self-care Accessories", 16350, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Eyelash Adhesive", "Makeup & Beauty Accessories", 900, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Home & Styling Collection ", "Home Decor", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Hair & body fragrance ", "Home Fragrance", 17395, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Whole body deodorant", "Bath & Body", 14900, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Hazel Cleanser", "Cleansers", 26900, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Mushy cleanser", "Cleansers", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Estrid Razor", "Self-care Accessories", 26500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["L'occitane Hand balm (cream flavour)", "Body Care", 79880, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["Rhode Lip treatment", "Lip Care", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+      // ["Exfoliating Facial Towel ", "Bath & Body", 11000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Disposable Bath Towel", "Bath & Body", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["Bath Crystals", "Bath & Body", 18100, "journal,notebook,pen", 13, "BESTSELLER"],
+      // ["Cottonelle", "Self-care Accessories", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Soy wax candle", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["Litbright Scented Candle", "Candles", 15300, "journal, notebook, pen", 13, "BESTSELLER"],
+  // ["Citronella Outdoor candle ", "Candles", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Citronella Bucket candle ", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],  
+  // ["Rose & Mysterious oud Scented candle", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Veyes natural aroma(Air Freshener) ", "Home Fragrance", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Flickering flame ", "Self-care Accessories", 16350, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Eyelash Adhesive", "Makeup & Beauty Accessories", 900, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Home & Styling Collection ", "Home Decor", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Coconut, white amber, vanilla, sandalwoos scented candle", "Candles", 16000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Led Candle", "Candles", 12000, "journal,notebook,pen", 13, "BESTSELLER"], 
-  ["Vanilla Caramel Scented candle ", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Grape essential oil ", "Home Fragrance", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
-    ["AB Room spray ", "Home Fragrance", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Iced Violet Home Fragrance", "Home Fragrance", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Splenda Fragrance", "Home Fragrance", 22000, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Fragrant Disc", "Home Fragrance", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Fenty body wash", "Body Wash", 64000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Led Candle", "Candles", 12000, "journal,notebook,pen", 13, "BESTSELLER"], 
+  // ["Vanilla Caramel Scented candle ", "Candles", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Grape essential oil ", "Home Fragrance", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
+    // ["AB Room spray ", "Home Fragrance", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Iced Violet Home Fragrance", "Home Fragrance", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Splenda Fragrance", "Home Fragrance", 22000, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Fragrant Disc", "Home Fragrance", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
+  // ["Fenty body wash", "Body Wash", 64000, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Double-sided tabletop mirror", "Home Decor", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Press-on nails-12 pieces", "Makeup & Beauty Accessories", 4200, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Disposable Bath Towel", "Bath & Body", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
