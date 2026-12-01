@@ -11649,13 +11649,23 @@ function Hero({
                     >
                       Login
                     </a>
-                    <a
+                    {/* <a
                       href="/register"
                       onClick={() => setMobileMenuOpen(false)}
                       className="flex min-h-11 items-center justify-center rounded-xl bg-[#F7F2EA] px-3 text-[14px] font-semibold text-[#30232F] transition-colors hover:bg-[#D9BE8B]"
                     >
                       Register
-                    </a>
+                    </a> */}
+
+                    <a
+  href="/register"
+  onClick={() => setMobileMenuOpen(false)}
+  className="flex min-h-11 items-center justify-center rounded-xl border border-[#D9BE8B]/55 px-3 text-[14px] font-semibold text-[#FFF9EF] transition-colors hover:bg-[#D9BE8B]/10 hover:text-[#E9CDA0]"
+
+//   className="flex min-h-11 items-center justify-center rounded-xl bg-[##4B165C] px-3 text-[14px] font-semibold text-[red]!important transition-colors hover:bg-[#D9BE8B] hover:text-[#30232F]"
+>
+  Register
+</a>
                   </div>
                 </div>
               )}
