@@ -1,3 +1,5 @@
+
+
 // // The Soft Edit — catalogue data.
 // // Product images are imported from src/images (image01 - image54).
 // // Replace any file in src/images with your own photo of the same name to update it.
@@ -1573,10 +1575,6 @@ export const COLLECTIONS = [
   ...c,
   image: img(c.kw, 300 + i, 800, 1000),
   count: STORE_PRODUCTS.filter((p) => p.category === c.name).length,
-}));.map((c, i) => ({
-  ...c,
-  image: img(c.kw, 300 + i, 800, 1000),
-  count: STORE_PRODUCTS.filter((p) => p.category === c.name).length,
 }));
 
 export const SHOP_BANNERS = [
@@ -1747,8 +1745,6 @@ export const ngn = (n: number) =>
 
 export const slugify = (s: string) =>
   s.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-
-
 
 
 
