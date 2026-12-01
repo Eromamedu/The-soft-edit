@@ -734,7 +734,7 @@ import image114 from "../images/IMG-20261121-WA0115.jpg";
 // import image128 from "../images/IMG-20261121-WA0131.jpg";
 // import image129 from "../images/IMG-20261121-WA0134.jpg";
 // import image130 from "../images/IMG-20261121-WA0137.jpg";
-import image131 from "../images/IMG-20261121-WA0140.jpg";
+// import image131 from "../images/IMG-20261121-WA0140.jpg";
 // import image132 from "../images/IMG-20261121-WA0143.jpg";
 // import image133 from "../images/IMG-20261121-WA0146.jpg";
 // import image134 from "../images/IMG-20261121-WA0149.jpg";
@@ -1469,7 +1469,7 @@ const rows: Row[] = [
         ["Dr Teals Shea Sugar Scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Rice Milk & Velvet Acai", "Self-care Accessories", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr. Teals Probiotics Lemon", "Wellness & Pantry", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Kenco salted caramel latte", "Wellness & Pantry", 11500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Kenco caramel latte", "Wellness & Pantry", 11500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Shea sugar scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
 
 
