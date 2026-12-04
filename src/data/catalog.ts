@@ -614,7 +614,7 @@ import image05 from "../images/IMG-20261115-WA0017.jpg";
 import image06 from "../images/IMG-20261115-WA0018.jpg";
 import image07 from "../images/IMG-20261115-WA0019.jpg";
 import image08 from "../images/IMG-20261115-WA0020.jpg";
-import image09 from "../images/IMG-20261115-WA0021.jpg";
+// import image09 from "../images/IMG-20261115-WA0021.jpg";
 
 import image10 from "../images/IMG-20261115-WA0022.jpg";
 import image11 from "../images/IMG-20261115-WA0023.jpg";
@@ -1053,7 +1053,7 @@ image319, image320, image321, image322, image323,
 image324, image325, image326, image327, image328,
 image329, image330, image331,
    image02, image03, image04, image05,
-  image06, image07, image08, image09, image10,
+  image06, image07, image08, image10,
   image11, image12, image14, image15,
   image16, image17, image18, image19, image20,
   image21, image22, image23, image24, image25,
@@ -1449,7 +1449,7 @@ const rows: Row[] = [
   // Bags
   ["Aveeno Body Oil", "Bath & Body", 34500, "tote,bag,leather", 8, "BESTSELLER"],
   ["Ex-callus Exfoliating Socks", "Bath & Body", 9500, "handbag,fashion", 5],
-  ["Round-lab Toner 150ml", "Toners", 39500, "mini,handbag", 10],
+  // ["Round-lab Toner 150ml", "Toners", 39500, "mini,handbag", 10],
   ["Medicube Collagen Jelly Cream", "Face Creams", 33000, "raffia,bag", 11, "NEW"],
   ["Exfoliating Toner", "Toners", 39000, "clutch,bag", 7],
   ["Healthy Foot Cream", "Body Care", 18999, "canvas,tote,bag", 20],
@@ -1464,7 +1464,7 @@ const rows: Row[] = [
   // Creams
   ["Dove Moisturizing Cream", "Face Creams", 2800, "face,cream,jar", 5, "BESTSELLER"],
   ["Vitamin C glowing mask", "Masks & Treatments", 3500, "moisturizer,cream", 9],
-  ["The Round lab toner 100ml", "Toners", 23200, "shea,butter,skincare", 13],
+  ["The Round lab toner 150ml", "Toners", 39500, "shea,butter,skincare", 13],
   ["Sakura Lip Mask", "Lip Care", 2500, "night,cream,skincare", 6],
   ["Laneige Moisturizer", "Face Creams", 55000, "hand,cream", 22],
   ["Collagen Lip Mask", "Lip Care", 2500, "sunscreen,skincare", 10, "NEW"],
@@ -1503,7 +1503,7 @@ const rows: Row[] = [
   ["Pro-collagen cleansing balm", "Cleansers", 131794, "ceramic,mug,coffee", 16],
     ["Biodance bio-collagen mask", "Masks & Treatments", 36900, "stoneware,plates", 7],
   // ["Gold Cutlery Set", "Self-care Accessories", 28800, "gold,cutlery", 5, "THE EDIT"],
-  ["Roundlab toner", "Toners", 36900, "crystal,glass,tumbler", 11],
+  ["Round lab toner 100ml", "Toners", 23200, "crystal,glass,tumbler", 11],
   ["Rhode lip gloss", "Lip Care", 49000, "teapot,tea,ceramic", 6],
 
   // Self-care Basics
