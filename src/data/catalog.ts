@@ -963,6 +963,7 @@ import image355 from "../images/IMG-20261203-WA0020.jpg"
 import image356 from "../images/IMG-20261203-WA0021.jpg"
 import image357 from "../images/IMG-20261203-WA0022.jpg"
 import image358 from "../images/IMG-20261203-WA0023.jpg"
+import image359 from "../images/IMG-20261204-WA9860.jpg"
 
 
 
@@ -1020,7 +1021,7 @@ import image358 from "../images/IMG-20261203-WA0023.jpg"
 
 
 const PRODUCT_IMAGES: string[] = [
-image3311,
+image3311, image359,
 image332, image333, image334, image335, image336,
 image337, image338, image339, image340, image341,
 image342, image343, image344, image345, image346,
@@ -1315,6 +1316,7 @@ const img = (kw: string, id: number, w = 700, h = 880) => {
 type Row = [string, string, number, string, number, string?];
 
 const rows: Row[] = [
+       ["Salt & stone body wash ", "body & bath", 29000, "journal,notebook,pen", 13, "BESTSELLER"],
      ["The Spray bottle ", "Serums", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
    [" Egg crate ", "Serums", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
    ["Eleganza head massage brush", "Serums", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1486,7 +1488,7 @@ const rows: Row[] = [
     ["Biodance bio-collagen mask", "Masks & Treatments", 36900, "stoneware,plates", 7],
   // ["Gold Cutlery Set", "Self-care Accessories", 28800, "gold,cutlery", 5, "THE EDIT"],
   ["Roundlab toner", "Toners", 36900, "crystal,glass,tumbler", 11],
-  ["Rhode lip gloss", "Lip Care", 24800, "teapot,tea,ceramic", 6],
+  ["Rhode lip gloss", "Lip Care", 49000, "teapot,tea,ceramic", 6],
 
   // Self-care Basics
   ["Baylis & Harding present boxes", "Accessories", 36900, "bath,tray,bamboo", 7],
