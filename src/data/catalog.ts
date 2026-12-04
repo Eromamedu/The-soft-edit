@@ -935,6 +935,42 @@ import image328 from "../images/IMG-20261201-WA0048.jpg"
 import image329 from "../images/IMG-20261201-WA0049.jpg"
 import image330 from "../images/IMG-20261201-WA0051.jpg"
 import image331 from "../images/IMG-20261201-WA0052.jpg"
+import image3311 from "../images/IMG-20261202-WA0003.jpg"
+import image332 from "../images/IMG-20261202-WA0004.jpg"
+import image333 from "../images/IMG-20261202-WA0005.jpg"
+import image334 from "../images/IMG-20261202-WA0007.jpg"
+import image335 from "../images/IMG-20261202-WA0009.jpg"
+import image336 from "../images/IMG-20261202-WA0012.jpg"
+import image337 from "../images/IMG-20261202-WA0014.jpg"
+import image338 from "../images/IMG-20261202-WA0015.jpg"
+import image339 from "../images/IMG-20261203-WA0004.jpg"
+import image340 from "../images/IMG-20261203-WA0005.jpg"
+import image341 from "../images/IMG-20261203-WA0006.jpg"
+import image342 from "../images/IMG-20261203-WA0007.jpg"
+import image343 from "../images/IMG-20261203-WA0008.jpg"
+import image344 from "../images/IMG-20261203-WA0009.jpg"
+import image345 from "../images/IMG-20261203-WA0010.jpg"
+import image346 from "../images/IMG-20261203-WA0011.jpg"
+import image347 from "../images/IMG-20261203-WA0012.jpg"
+import image348 from "../images/IMG-20261203-WA0013.jpg"
+import image349 from "../images/IMG-20261203-WA0014.jpg"
+import image350 from "../images/IMG-20261203-WA0015.jpg"
+import image351 from "../images/IMG-20261203-WA0016.jpg"
+import image352 from "../images/IMG-20261203-WA0017.jpg"
+import image353 from "../images/IMG-20261203-WA0018.jpg"
+import image354 from "../images/IMG-20261203-WA0019.jpg"
+import image355 from "../images/IMG-20261203-WA0020.jpg"
+import image356 from "../images/IMG-20261203-WA0021.jpg"
+import image357 from "../images/IMG-20261203-WA0022.jpg"
+import image358 from "../images/IMG-20261203-WA0023.jpg"
+
+
+
+
+
+
+
+
 // import image332 from "../images/IMG-20261201-WA0053.jpg"
 
 
@@ -984,7 +1020,13 @@ import image331 from "../images/IMG-20261201-WA0052.jpg"
 
 
 const PRODUCT_IMAGES: string[] = [
-   image255, image256,
+image3311,
+image332, image333, image334, image335, image336,
+image337, image338, image339, image340, image341,
+image342, image343, image344, image345, image346,
+image347, image348, image349, image350, image351,
+image352, image353, image354, image355, image356,
+image357, image358,  image255, image256,
 image257, image258, image259, image260, image263, 
 image264, image265, image266,
 image267, image268, image269, image270, image271,
@@ -1273,6 +1315,35 @@ const img = (kw: string, id: number, w = 700, h = 880) => {
 type Row = [string, string, number, string, number, string?];
 
 const rows: Row[] = [
+     ["The Spray bottle ", "Serums", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+   [" Egg crate ", "Serums", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Eleganza head massage brush", "Serums", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
+   [" Excellent houseware", "Serums", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Ceramic mug coaster ", "Serums", 14280, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Children slippers ", "Serums", 5100, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Sallea strawberry candles", "Serums", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Glass jug ", "Serums", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
+   [" Plastic bathing brush ", "Serums", 1900, "journal,notebook,pen", 13, "BESTSELLER"],
+   [" Ice block moulder ", "Serums", 6200, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Storage bowl container- gold handle ", "Serums", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Beverage Tins ", "Serums", 9800, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["W with love drinking cup ", "Serums", 6850, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["8D Eyelashes", "Serums", 3000, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Christmas mug ", "Serums", 3450, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Fancy kit jug ", "Serums", 6850, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Christmas mug ", "Serums", 3450, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Blue mug ", "Serums", 7600, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Sauce plate ", "Serums", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Salad tong ", "Serums", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["The bathing bowl ", "Serums", 19200, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Love shaped plate ", "Serums", 7100, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Love shaped plate ", "Serums", 7100, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Makeup mirror", "Serums", 6800, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["The golden straw glass ", "Serums", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Hong zhi sheng", "Serums", 3600, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Silicon pot holder", "Serums", 2500, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Silicon brush", "Serums", 1820, "journal,notebook,pen", 13, "BESTSELLER"],
+
    ["Eucerin Even Pigment Perfector Dual serum", "Serums", 53200, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr. Teals kids", "Bath & Body", 9900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Doris oat milk perfume body wash", "Body Wash", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
