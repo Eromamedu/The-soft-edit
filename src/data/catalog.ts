@@ -1321,8 +1321,10 @@ type Row = [string, string, number, string, number, string?];
 
 const rows: Row[] = [
        ["The Spray bottle  ", "body & bath", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
-       
-     [" Salt & stone body wash", "Serums", 29000, "journal,notebook,pen", 13, "BESTSELLER"],
+       [" Salt & stone body wash", "Serums", 29000, "journal,notebook,pen", 13, "BESTSELLER"],
+              [" Byoma hydrating serum", "Serums", 33000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Tatcha the dewy skin", "Serums", 130000, "journal,notebook,pen", 13, "BESTSELLER"],
+
    [" Egg crate ", "Serums", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
    ["Eleganza head massage brush", "Serums", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
    [" Excellent houseware", "Serums", 3800, "journal,notebook,pen", 13, "BESTSELLER"],
