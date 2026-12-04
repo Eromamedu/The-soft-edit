@@ -1556,7 +1556,7 @@ import {
 import { STORE_PRODUCTS, ngn } from "../data/catalog";
 
 import {
-  FREE_SHIPPING_OVER,
+  // FREE_SHIPPING_OVER,
   createOrder,
   isEmail,
   makeReference,
@@ -2095,7 +2095,7 @@ export default function PreOrderPage({ go }: { go: Go }) {
     {
       icon: Truck,
       title: "Delivered to your door",
-      text: `Free delivery over ${ngn(FREE_SHIPPING_OVER)}.`,
+      // text: `Free delivery over ${ngn(FREE_SHIPPING_OVER)}.`,
     },
     {
       icon: ShieldCheck,
@@ -2677,7 +2677,7 @@ export default function PreOrderPage({ go }: { go: Go }) {
                   </div>
 
                   <p className="text-[10px] text-[#89766A]">
-                    Free delivery on orders over {ngn(FREE_SHIPPING_OVER)}.
+                    {/* Free delivery on orders over {ngn(FREE_SHIPPING_OVER)}. */}
                   </p>
 
                 </div>
