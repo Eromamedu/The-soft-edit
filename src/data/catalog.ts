@@ -966,6 +966,11 @@ import image358 from "../images/IMG-20261203-WA0023.jpg"
 import image359 from "../images/IMG-20261204-WA9860.jpg"
 import image360 from "../images/IMG-20261204-WA6043.jpg"
 import image361 from "../images/IMG-20261204-WA9938.jpg"
+import image362 from "../images/IMG-20261204-WA8308.jpg"
+import image363 from "../images/IMG-20261204-WA8865.jpg"
+
+
+// import image362 fromm "../images/img-20261204-w"
 
 
 
@@ -1025,7 +1030,7 @@ import image361 from "../images/IMG-20261204-WA9938.jpg"
 
 
 const PRODUCT_IMAGES: string[] = [
-image3311, image359,image360, image361,
+image3311, image359,image360, image361, image362, image363,
 image332, image333, image334, image335, image336,
 image337, image338, image339, image340, image341,
 image342, image343, image344, image345, image346,
@@ -1323,7 +1328,11 @@ const rows: Row[] = [
        ["The Spray bottle  ", "body & bath", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
        [" Salt & stone body wash", "Serums", 29000, "journal,notebook,pen", 13, "BESTSELLER"],
               [" Byoma hydrating serum", "Serums", 33000, "journal,notebook,pen", 13, "BESTSELLER"],
-       ["Tatcha the dewy skin", "Serums", 130000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Tatcha the dewy skin cream", "Serums", 130000, "journal,notebook,pen", 13, "BESTSELLER"],
+              ["Elemis midnight glow ritual", "Serums", 109000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Kiss New York", "Serums", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
+
+
 
    [" Egg crate ", "Serums", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
    ["Eleganza head massage brush", "Serums", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
