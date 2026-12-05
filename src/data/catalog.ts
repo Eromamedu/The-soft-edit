@@ -1776,7 +1776,7 @@ const rows: Row[] = [
         ["Activelle Deodorant", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["The book- Raising the complete child", "Candles", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Eyelash Adhesive", "Candles", 900, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["The book- Capri Dolce Vita", "Candles", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Capri Dolce Vita", "Candles", 12200, "journal,notebook,pen", 15, "BESTSELLER"],
         ["Veyes Reed Diffuse", "Candles", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
         // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
         // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
