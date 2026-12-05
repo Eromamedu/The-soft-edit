@@ -1780,7 +1780,7 @@ const rows: Row[] = [
         ["Veyes Reed Diffuse", "Candles", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Women's devotional bible", "Candles", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Marvis whitening mint", "Candles", 28000, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Exfoliatinf facial towels", "Candles", 11000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Exfoliating facial towels", "Candles", 11000, "journal,notebook,pen", 13, "BESTSELLER"],
 
         
        
