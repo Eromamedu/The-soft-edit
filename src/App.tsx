@@ -20770,6 +20770,7 @@ import PreOrderPage from "./pages/PreOrderPage";
 import imageWA0004 from "./images/IMG-20261026-WA0004.jpg";
 import imageWA0006 from "./images/IMG-20261026-WA0006.jpg";
 import imageWA0007 from "./images/IMG-20261026-WA0007.jpg";
+import { Trash2 } from "lucide-react";
 import imageWA0008 from "./images/IMG-20261026-WA0008.jpg";
 import {
   ArrowDown,
@@ -22835,14 +22836,23 @@ function ShoppingBagDrawer({
                         </button>
                       </div>
 
-                      <button
+                      {/* <button
                         type="button"
                         aria-label={`Delete ${product.name} from bag`}
                         onClick={() => onUpdateQuantity(product.id, -quantity)}
                         className="text-[10px] font-semibold tracking-[0.12em] text-red-700 underline underline-offset-4"
                       >
                         DELETE
-                      </button>
+                      </button> */}
+                      <button
+  type="button"
+  aria-label={`Delete ${product.name} from bag`}
+  onClick={() => onUpdateQuantity(product.id, -quantity)}
+  className="flex h-9 w-9 items-center justify-center text-[#89766A] transition-colors duration-300 hover:bg-red-50 hover:text-red-700"
+  title="Remove item"
+>
+  <Trash2 size={17} strokeWidth={1.6} />
+</button>
                     </div>
                   </div>
                 </article>
