@@ -1170,7 +1170,7 @@ image364, image365, image366, image367, image368,
   image397, image398, image399, image400, image401,
   image402, image403, image404, image405, image406,
   image407, image408, image409, image410, image411, 
-  image412, image413,
+  image412, image413,image386, image387, image388,
 
 // image252, image253, image254,
 // image01, image203, image204
@@ -1778,9 +1778,9 @@ const rows: Row[] = [
         ["Eyelash Adhesive", "Candles", 900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["The book- Capri Dolce Vita", "Candles", 12200, "journal,notebook,pen", 15, "BESTSELLER"],
         ["Veyes Reed Diffuse", "Candles", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
-        // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
-        // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
-        // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Women's devotional bible", "Candles", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Marvis whitening mint", "Candles", 28000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Exfoliatinf facial towels", "Candles", 11000, "journal,notebook,pen", 13, "BESTSELLER"],
 
         
        
