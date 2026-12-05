@@ -968,6 +968,73 @@ import image360 from "../images/IMG-20261204-WA6043.jpg"
 import image361 from "../images/IMG-20261204-WA9938.jpg"
 import image362 from "../images/IMG-20261204-WA8308.jpg"
 import image363 from "../images/IMG-20261204-WA8865.jpg"
+import image364 from "../images/IMG-20261204-WA0069.jpg"
+import image365 from "../images/IMG-20261204-WA0070(1).jpg"
+import image366 from "../images/IMG-20261204-WA0073(1).jpg"
+import image367 from "../images/IMG-20261204-WA0076.jpg"
+import image368 from "../images/IMG-20261204-WA0077(1).jpg"
+import image369 from "../images/IMG-20261204-WA0083(1).jpg"
+import image370 from "../images/IMG-20261204-WA0087.jpg"
+import image371 from "../images/IMG-20261204-WA0088.jpg"
+import image372 from "../images/IMG-20261205-WA0075.jpg"
+import image373 from "../images/IMG-20261205-WA0287.jpg"
+import image374 from "../images/IMG-20261205-WA0307.jpg"
+import image375 from "../images/IMG-20261205-WA0817.jpg"
+import image376 from "../images/IMG-20261205-WA0901.jpg"
+import image377 from "../images/IMG-20261205-WA0990.jpg"
+import image378 from "../images/IMG-20261205-WA1090.jpg"
+import image379 from "../images/IMG-20261205-WA1406.jpg"
+import image380 from "../images/IMG-20261205-WA1519.jpg"
+import image381 from "../images/IMG-20261205-WA1523.jpg"
+import image382 from "../images/IMG-20261205-WA2147.jpg"
+import image383 from "../images/IMG-20261205-WA2448.jpg"
+import image384 from "../images/IMG-20261205-WA2571.jpg"
+import image385 from "../images/IMG-20261205-WA2763.jpg"
+import image386 from "../images/IMG-20261205-WA2926.jpg"
+import image387 from "../images/IMG-20261205-WA3008.jpg"
+import image388 from "../images/IMG-20261205-WA3029.jpg"
+import image389 from "../images/IMG-20261205-WA3662.jpg"
+import image390 from "../images/IMG-20261205-WA3770.jpg"
+import image391 from "../images/IMG-20261205-WA4261.jpg"
+import image392 from "../images/IMG-20261205-WA4547.jpg"
+import image393 from "../images/IMG-20261205-WA5229.jpg"
+import image394 from "../images/IMG-20261205-WA5396.jpg"
+import image395 from "../images/IMG-20261205-WA5501.jpg"
+import image396 from "../images/IMG-20261205-WA5703.jpg"
+import image397 from "../images/IMG-20261205-WA6317.jpg"
+import image398 from "../images/IMG-20261205-WA6439.jpg"
+import image399 from "../images/IMG-20261205-WA6916.jpg"
+import image400 from "../images/IMG-20261205-WA6948.jpg"
+import image401 from "../images/IMG-20261205-WA6990.jpg"
+import image402 from "../images/IMG-20261205-WA7284.jpg"
+import image403 from "../images/IMG-20261205-WA7295.jpg"
+import image404 from "../images/IMG-20261205-WA7683.jpg"
+import image405 from "../images/IMG-20261205-WA7870.jpg"
+import image406 from "../images/IMG-20261205-WA8245.jpg"
+import image407 from "../images/IMG-20261205-WA8474.jpg"
+import image408 from "../images/IMG-20261205-WA8526.jpg"
+import image409 from "../images/IMG-20261205-WA8733.jpg"
+import image410 from "../images/IMG-20261205-WA9102.jpg"
+import image411 from "../images/IMG-20261205-WA9350.jpg"
+import image412 from "../images/IMG-20261205-WA9358.jpg"
+import image413 from "../images/IMG-20261205-WA4936.jpg"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 // import image362 fromm "../images/img-20261204-w"
@@ -1062,7 +1129,8 @@ image329, image330, image331,
   image36, image37, image38, image39, image40,
   image41, image42, image43, image44, image45,
   image46, image47, image48, image49, image50,
-  image51,  image53, image54, image55,
+  image51,  image53, image54, image55, 
+  
   // image59,image61, image62, image63, image66, image68,   image75, 
   //  image90,   image94, 
   // image69, image97, image98, image99, image100,
@@ -1093,6 +1161,16 @@ image242, image243, image244, image245, image246,
 image247, image248, image249, image250, image251,
 image252, 
 image253, image254,
+image364, image365, image366, image367, image368,
+  image369, image370, image371, image372, image373,
+  image374, image375, image376, image377, image378, 
+  image379, image380, image381, image382, image383,
+  image384, image385, image389, image390, image391,
+  image392, image393, image394, image395, image396,
+  image397, image398, image399, image400, image401,
+  image402, image403, image404, image405, image406,
+  image407, image408, image409, image410, image411, 
+  image412, image413,
 
 // image252, image253, image254,
 // image01, image203, image204
@@ -1391,16 +1469,16 @@ const rows: Row[] = [
         ["Dr. Teals Vitamin C ", "Wellness & Pantry", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr. Teals Magnesium spray- Minerals & Essential oils ", "Home Fragrance", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Cerave moisturizing cream", "Face Creams", 19350, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Boj Matte Sun", "Sun Care", 28500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Beauty of Joseon Matte sun stick", "Sun Care", 28500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Eucerin Photoaging control sun protection", "Sun Care", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Anua Niacinamide 10 TX4", "Serums", 24150, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Beauty of Joseon", "Self-care Accessories", 27000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Beauty of Joseon (Aqua Fresh Rice +B5)", "Self-care Accessories", 18700, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Salicylic acid daily gentle cleanser", "Cleansers", 15200, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Double brightening cream", "Face Creams", 19200, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Cosrx Low PH gel cleanser", "Cleansers", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove body spray", "Bath & Body", 5800, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove body spray- advanced care", "Bath & Body", 5800, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Propolis light cream ", "Face Creams", 28000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Propolis light cream ", "Face Creams", 28000 , "journal,notebook,pen", 13, "BESTSELLER"],
         ["E45 Creame", "Face Creams", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Relax Relief", "Bath & Body", 9650, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Blended Salt Soak", "Bath & Body", 12600, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1408,8 +1486,8 @@ const rows: Row[] = [
         ["Dr Teals pure epsom salt soaking solution", "Bath & Body", 12600, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Shea Sugar Scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Rice Milk & Velvet Acai", "Self-care Accessories", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Dr. Teals Probiotics Lemon", "Wellness & Pantry", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Kenco caramel latte", "Wellness & Pantry", 11500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr. Teals Probiotics Lemon", " Wellness & Pantry", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Kenco caramel latte", "Wellness & Pantry" , 11500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Shea sugar scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Hollister Feelin Chill", "Bath & Body", 17395, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove Relaxing body wash", "Bath & Body", 8200, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1425,7 +1503,7 @@ const rows: Row[] = [
         ["Dove moisturizing cream", "Bath & Body", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Bobycon cherry blossom", "Bath & Body", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Rixos", "Bath & Body", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Dr Teals Aluminium-free deodorant ", "Bath & Body", 5300, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dr Teals Aluminium-free deodorant ", "Bath & Body", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove- men care mineral powder", "Bath & Body", 7200, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Tila cocoa butter", "Bath & Body", 16350, "journal,notebook,pen", 13, "BESTSELLER"],
         ["M RIA Skin coconut body lotion", "Bath & Body", 12300, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1434,7 +1512,7 @@ const rows: Row[] = [
         ["Dove advanced care ", "Bath & Body", 5800, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Sebamed - Skin care oil ", "Bath & Body", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dermafactory hair growth tonic", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Tila Cocoa butter", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Tila Cocoa butter", "Bath & Body", 24550, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Seba med- Olive cleansing bar soap", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Tila body wash", "Bath & Body", 19500, "journal,notebook,pen", 13, "BESTSELLER"],
         // ["Dr Teals Shea sugar scrub", "Bath & Body", 13400, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -1482,7 +1560,7 @@ const rows: Row[] = [
   ["Collagen Lip Mask", "Lip Care", 12800, "lavender,candle", 11],
   ["Fenty skin toner", "Toners", 79000, "sandalwood,candle", 8],
   ["Collagen Eye Mask", "Eye Care", 2500, "votive,candle", 19],
-  ["Beauty of Joseon", "Self-care Accessories", 27000, "reed,diffuser", 9, "NEW"],
+  ["Beauty of Joseon (Probiotic) ", "Self-care Accessories", 27000, "reed,diffuser", 9, "NEW"],
 
   // Home Decor
   ["Fenty  Beauty Lip gloss", "Lip Care", 35999, "ceramic,vase", 6, "THE EDIT"],
@@ -1653,6 +1731,58 @@ const rows: Row[] = [
                         ["Nature EAU NABATI Oil Diffuser", "Home Fragrance", 24000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Cosmetic Box ", "Home Decor", 38700, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+                ["Baby Seba med boy milk", "Candles", 15000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Seba med moisturising baby lotion", "Candles", 19000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin pigment perfector (daycare)", "Candles", 32000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Seba med cleansing bar (small) ", "Candles", 7800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin pigment perfector (nightcare)", "Candles", 32000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin moisturising body cream", "Candles", 32800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Madagascar centella", "Candles", 32000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["L'occitane en provence shower oil (250ml) ", "Candles", 52500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Journal", "Candles", 15500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- He who promised is faithful", "Candles", 18500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Power words", "Candles", 12600, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Home & styling collection", "Candles", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Majestic pure massage oil", "Candles", 28400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- How teens win", "Candles", 16550, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- 3-minute prayers for brave boys ", "Candles", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eucerin hydra repair", "Candles", 28850, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Sketch book", "Candles", 12800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bible devotion for girls", "Candles", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- How to win friends and influence people", "Candles", 14000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Washi tape", "Candles", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["3- minute devotion for girls", "Candles", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Surrounded by liars", "Candles", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The praying woman's devotional", "Candles", 14600, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- A Parent's Guide To Youtube ", "Candles", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dishie serum", "Candles", 26900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Moments with God for men", "Candles", 13600, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Biodeance refreshing sea mask", "Candles", 36900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["NLT Premium gift bible", "Candles", 25000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Venice Italy", "Candles", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Blackberry & bay premium incense sticks", "Candles", 5000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Mushy face & body cleanser", "Candles", 9500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Surrounded by bad bosses", "Candles", 22500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Flickering flame", "Candles", 16350, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- 3-minute prayers for courageous girls", "Candles", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bible devotion for boys", "Candles", 14200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Hidden Potentials", "Candles", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- One Minute Devotion For Girls", "Candles", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Finding  Me", "Candles", 30800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- A Parent's Guide To Pornography", "Candles", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Surrounded by idiots", "Candles", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Medicube face brush", "Candles", 18930, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Acai berry bath crystals", "Candles", 18100, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Activelle Deodorant", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Raising the complete child", "Candles", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Eyelash Adhesive", "Candles", 900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["The book- Capri Dolce Vita", "Candles", 12200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Veyes Reed Diffuse", "Candles", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Serenity candle", "Candles", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+
+        
        
 
 
