@@ -4337,6 +4337,7 @@
 
 import { supabase } from "../lib/supabase";
 import { createPortal } from "react-dom";
+import { Trash2 } from "lucide-react";
 import FaceCreamCollectionPage from "./Facepage";
 import SerumCollectionPage from "./SerumCollectionPage";
 import BodyCreamCollectionPage from "./creampage";
@@ -7631,8 +7632,18 @@ function ShoppingBagDrawer({
                         >
                           <Plus size={13} />
                         </button>
-                      </div>
 
+                         
+                      </div>
+<button
+                          type="button"
+                          aria-label={`Delete ${product.name} from bag`}
+                          onClick={() => onUpdateQuantity(product.id, -quantity)}
+                          className="flex h-9 w-9 items-center justify-center text-[#89766A] transition-colors duration-300 hover:bg-red-50 hover:text-red-700"
+                          title="Remove item"
+                        >
+                          <Trash2 size={17} strokeWidth={1.6} />
+                        </button>
                       <span className="text-[9px] tracking-[0.1em] text-[#7D8768]">
                         THE SOFT EDIT
                       </span>
