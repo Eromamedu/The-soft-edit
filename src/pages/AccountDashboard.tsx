@@ -4618,43 +4618,50 @@ type HeaderProps = {
 };
 
 
+// const heroNavigation = [
+//   {
+//     label: "Serum",
+//     href: "/serum",
+//     items: [
+//       { label: "All Serums", href: "#shop" },
+//       { label: "Hydrating Serums", href: "#shop" },
+//       { label: "Brightening Serums", href: "#shop" },
+//     ],
+//   },
+//   {
+//     label: "Face Cream",
+//     href: "/face-creams",
+//     items: [
+//       { label: "All Face Creams", href: "#shop" },
+//       { label: "Day Creams", href: "#shop" },
+//       { label: "Night Creams", href: "#shop" },
+//     ],
+//   },
+//   {
+//     label: "Body Cream",
+//     href: "/body-creams",
+//     items: [
+//       { label: "All Body Creams", href: "#shop" },
+//       { label: "Body Butters", href: "#shop" },
+//       { label: "Body Lotions", href: "#shop" },
+//     ],
+//   },
+//   {
+//     label: "See More",
+//     href: "/all-products",
+//     items: [
+//       { label: "All Products", href: "#shop" },
+//       { label: "Our Story", href: "#our-story" },
+//       { label: "Contact Us", href: "#footer" },
+//     ],
+//   },
+// ];
 const heroNavigation = [
-  {
-    label: "Serum",
-    href: "/serum",
-    items: [
-      { label: "All Serums", href: "#shop" },
-      { label: "Hydrating Serums", href: "#shop" },
-      { label: "Brightening Serums", href: "#shop" },
-    ],
-  },
-  {
-    label: "Face Cream",
-    href: "/face-creams",
-    items: [
-      { label: "All Face Creams", href: "#shop" },
-      { label: "Day Creams", href: "#shop" },
-      { label: "Night Creams", href: "#shop" },
-    ],
-  },
-  {
-    label: "Body Cream",
-    href: "/body-creams",
-    items: [
-      { label: "All Body Creams", href: "#shop" },
-      { label: "Body Butters", href: "#shop" },
-      { label: "Body Lotions", href: "#shop" },
-    ],
-  },
-  {
-    label: "See More",
-    href: "/all-products",
-    items: [
-      { label: "All Products", href: "#shop" },
-      { label: "Our Story", href: "#our-story" },
-      { label: "Contact Us", href: "#footer" },
-    ],
-  },
+  { label: "Skincare", href: "/product-line/skincare" },
+  { label: "Home & Decor", href: "/product-line/home-decor" },
+
+  { label: "Books", href: "/product-line/books" },
+  { label: "See More", href: "/product-line" },
 ];
 
 function Hero({
@@ -8334,8 +8341,35 @@ export function Footer() {
 
 
 /** Maps a URL path to the page key used by App. */
+// function resolvePage(fullPath: string): string {
+//   const path = fullPath.split("?")[0].split("#")[0].replace(/\/+$/, "") || "/";
+//   const known = [
+//     "/serum",
+//     "/face-creams",
+//     "/body-creams",
+//     "/all-products",
+//     "/product-line",
+//     "/waitlist",
+//     "/checkout",
+//     "/transfer",
+//     "/admin",
+//     "/my-account",
+//     "/my-favourites",
+//     "/my-orders",
+//   ];
+
+//   if (known.includes(path)) return path.slice(1);
+//   if (path.startsWith("/collection/")) return `collection:${path.slice(12)}`;
+//   if (path.startsWith("/product/")) return `product:${path.slice(9)}`;
+
+//   return "home";
+// }
+
+/** Maps a URL path to the page key used by App. */
 function resolvePage(fullPath: string): string {
-  const path = fullPath.split("?")[0].split("#")[0].replace(/\/+$/, "") || "/";
+  const path =
+    fullPath.split("?")[0].split("#")[0].replace(/\/+$/, "") || "/";
+
   const known = [
     "/serum",
     "/face-creams",
@@ -8352,12 +8386,22 @@ function resolvePage(fullPath: string): string {
   ];
 
   if (known.includes(path)) return path.slice(1);
-  if (path.startsWith("/collection/")) return `collection:${path.slice(12)}`;
-  if (path.startsWith("/product/")) return `product:${path.slice(9)}`;
+
+  // Category pages: /product-line/skincare, /product-line/home-decor, etc.
+  if (path.startsWith("/product-line/")) {
+    return `product-line:${path.slice(14)}`;
+  }
+
+  if (path.startsWith("/collection/")) {
+    return `collection:${path.slice(12)}`;
+  }
+
+  if (path.startsWith("/product/")) {
+    return `product:${path.slice(9)}`;
+  }
 
   return "home";
 }
-
 export default function AccountDashboard() {
   const [bagItems, setBagItems] = useState<BagItem[]>(() => {
     try {
@@ -8614,9 +8658,19 @@ return (
       />
       <BrandPromises />
     </>
-  ) : currentPage === "product-line" ? (
-  <ProductLinePage {...commerce} />
-) : currentPage.startsWith("collection:") ? (
+//  
+) : currentPage === "product-line" ||
+  currentPage.startsWith("product-line:") ? (
+  <ProductLinePage
+    key={currentPage}
+    {...commerce}
+    group={
+      currentPage.startsWith("product-line:")
+        ? currentPage.slice(13)
+        : undefined
+    }
+  />
+) : currentPage.startsWith(
   <CollectionPage slug={currentPage.slice(11)} {...commerce} />
 ) : currentPage.startsWith("product:") ? (
   <ProductDetailPage

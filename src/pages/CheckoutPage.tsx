@@ -9277,7 +9277,7 @@ export default function CheckoutPage({ items, onUpdateQuantity, onClearBag, go }
                       <span className="min-w-7 text-center text-xs">{quantity}</span>
                       <button type="button" aria-label="Increase" onClick={() => onUpdateQuantity(product.id, 1)} className="flex h-7 w-7 items-center justify-center hover:bg-[#EFE6DC]"><Plus size={12} /></button>
                     </div>
-                    <button type="button" aria-label={`Delete ${product.name}`} onClick={() => onUpdateQuantity(product.id, -quantity)} className="ml-4 text-[10px] font-semibold tracking-[0.12em] text-red-700 underline underline-offset-4">DELETE</button>
+                    <button type="button" aria-label={`Delete ${product.name}`} onClick={() => onUpdateQuantity(product.id, -quantity)} className="ml-4 ">DELETE</button>
                   </div>
                 </div>
               ))}
