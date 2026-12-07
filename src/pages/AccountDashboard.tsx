@@ -8658,7 +8658,28 @@ return (
       />
       <BrandPromises />
     </>
-//  
+// //  
+// ) : currentPage === "product-line" ||
+//   currentPage.startsWith("product-line:") ? (
+//   <ProductLinePage
+//     key={currentPage}
+//     {...commerce}
+//     group={
+//       currentPage.startsWith("product-line:")
+//         ? currentPage.slice(13)
+//         : undefined
+//     }
+//   />
+// ) : currentPage.startsWith("collection:") ? (
+//   <CollectionPage slug={currentPage.slice(11)} {...commerce} />
+// ) : currentPage.startsWith("product:") ? (
+//   <ProductDetailPage
+//     productId={Number(currentPage.slice(8))}
+//     onBuyNow={buyNow}
+//     {...commerce}
+//   />
+// ) : currentPage === "waitlist" ? (
+//   <WaitlistPage go={navigateTo} />
 ) : currentPage === "product-line" ||
   currentPage.startsWith("product-line:") ? (
   <ProductLinePage
@@ -8670,7 +8691,7 @@ return (
         : undefined
     }
   />
-) : currentPage.startsWith(
+) : currentPage.startsWith("collection:") ? (
   <CollectionPage slug={currentPage.slice(11)} {...commerce} />
 ) : currentPage.startsWith("product:") ? (
   <ProductDetailPage

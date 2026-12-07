@@ -220,4 +220,4 @@ export default function TransferPage({ go }: { go: Go }) {
       </div>
     </section>
   );
-}
+     }
