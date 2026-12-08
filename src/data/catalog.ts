@@ -12408,6 +12408,48 @@ import image410 from "../images/IMG-20261205-WA9102.jpg"
 import image411 from "../images/IMG-20261205-WA9350.jpg"
 import image412 from "../images/IMG-20261205-WA9358.jpg"
 import image413 from "../images/IMG-20261205-WA4936.jpg"
+import image414 from "../images/IMG-20261203-WA0036.jpg"
+import image415 from "../images/IMG-20261203-WA0037.jpg"
+import image416 from "../images/IMG-20261203-WA0039.jpg"
+import image417 from "../images/IMG-20261203-WA0040.jpg"
+import image418 from "../images/IMG-20261203-WA0042.jpg"
+import image419 from "../images/IMG-20261203-WA0045.jpg"
+import image420 from "../images/IMG-20261203-WA0047.jpg"
+import image421 from "../images/IMG-20261203-WA0049.jpg"
+import image422 from "../images/IMG-20261203-WA0051.jpg"
+import image423 from "../images/IMG-20261205-WA0006.jpg"
+import image424 from "../images/IMG-20261205-WA0007.jpg"
+import image425 from "../images/IMG-20261205-WA0009.jpg"
+import image426 from "../images/IMG-20261205-WA0012.jpg"
+import image427 from "../images/IMG-20261205-WA0013.jpg"
+import image428 from "../images/IMG-20261205-WA0015.jpg"
+import image429 from "../images/IMG-20261205-WA0016.jpg"
+import image430 from "../images/IMG-20261205-WA0020.jpg"
+import image431 from "../images/IMG-20261205-WA0022.jpg"
+import image432 from "../images/IMG-20261205-WA0024.jpg"
+import image433 from "../images/IMG-20261205-WA0027.jpg"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12560,7 +12602,13 @@ image364, image365, image366, image367, image368,
   image397, image398, image399, image400, image401,
   image402, image403, image404, image405, image406,
   image407, image408, image409, image410, image411, 
-  image412, image413,image386, image387, image388,
+  image412,image386, image387, image388,
+  image413, image414, image415, image416, image417,
+image418, image419, image420, image421, image422,
+image423, image424, image425, image426, image427,
+image428, image429, image430, image431, image432,
+image433,
+
 
 // image252, image253, image254,
 // image01, image203, image204
@@ -13167,10 +13215,32 @@ const rows: Row[] = [
         ["The book- Raising the complete child", "Books & Journals", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Eyelash Adhesive", "Makeup & Beauty Accessories", 900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["The book- Capri Dolce Vita", "Books & Journals", 12200, "journal,notebook,pen", 15, "BESTSELLER"],
-        ["Veyes Reed Diffuse", "Home Fragrance", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
+        // ["Veyes Reed Diffuse", "Home Fragrance", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Women's devotional bible", "Books & Journals", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Marvis whitening mint", "Bath & Body", 28000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Exfoliating facial towels", "Bath & Body", 11000, "journal,notebook,pen", 13, "BESTSELLER"],
+                ["Veyes reed diffuse", "Home Fragrance", 5950, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Botanical mood", "Home & Decor", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Mobile phone camera fill light", "Home & Decor", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Plastic Hangers- 5pcs", "Bath & Body", 3900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Makeup posture", "Makeup & lashes", 1200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Atmosphere mirror", "Home & Decor", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Purple Pillow", "Home & Decor", 8950, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Flower & Garden Vase", "Home & Decor", 15500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bathroom solutions", "Bath & Body", 8800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Decorative book", "Books", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["jewelry box", "Makeup & lashes", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Haoda bathroom supplies", "Bath & Body", 9200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Snacks bowl", "Kitchen & dining", 15300, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Atmosphere pot pourri Eucalyptus", "Home & Decor", 8800, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Pencil Sharpener" , "Home & Decor", 1800 , "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Soft Sub Edge control", "Home & Decor", 3800 , "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Amra Pods", "Bath & Body", 7200, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Sure Wholebody", "Bath & Body", 14900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Sunday Rain Bath Crystals", "Bath & Body", 18100, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Hollister feeling glow", "Bath & Body", 17395, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Dove Nourishing Body wash", "Bath & Body", 24000, "journal,notebook,pen", 13, "BESTSELLER"],
+
 
         
        
