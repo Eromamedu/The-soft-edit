@@ -9907,11 +9907,17 @@ async function signOutFromAccount() {
                   src={logo}
                   alt="The Soft Edit"
                   // className="h-auto w-[195px] max-w-[52vw] object-contain sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px]"
-                  className={`h-auto object-contain transition-all duration-300 ${
-  userName
-    ? "w-[165px] max-w-[44vw] sm:w-[145px] md:w-[205px] lg:w-[235px] xl:w-[255px]"
-    : "w-[195px] max-w-[52vw] sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px]"
-}`}
+//                   className={`h-auto object-contain transition-all duration-300 ${
+//   userName
+//     ? "w-[165px] max-w-[44vw] sm:w-[159px] md:w-[205px] lg:w-[235px] xl:w-[255px]"
+//     : "w-[195px] max-w-[52vw] sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px]"
+// }`}
+ className={`h-auto object-contain transition-[width,max-width] duration-300 sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px] ${
+                    userName
+                      ? "w-[190px] max-w-[36vw]"
+                      : "w-[195px] max-w-[52vw]"
+                  }`}
+
                   style={{
                     mixBlendMode: "screen",
                     filter: "brightness(1.65) saturate(1.12)",
