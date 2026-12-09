@@ -8860,6 +8860,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { ArrowLeft, Banknote, Check, CreditCard, Loader2, Minus, Plus, ShieldCheck, Tag } from "lucide-react";
 import { ngn } from "../data/catalog";
+import { Trash2 } from "lucide-react";
 import { supabase } from "../lib/supabase";
 import {
   BANK,
@@ -9277,7 +9278,17 @@ export default function CheckoutPage({ items, onUpdateQuantity, onClearBag, go }
                       <span className="min-w-7 text-center text-xs">{quantity}</span>
                       <button type="button" aria-label="Increase" onClick={() => onUpdateQuantity(product.id, 1)} className="flex h-7 w-7 items-center justify-center hover:bg-[#EFE6DC]"><Plus size={12} /></button>
                     </div>
-                    <button type="button" aria-label={`Delete ${product.name}`} onClick={() => onUpdateQuantity(product.id, -quantity)} className="ml-4 ">DELETE</button>
+                    {/* <button type="button" aria-label={`Delete ${product.name}`} onClick={() => onUpdateQuantity(product.id, -quantity)} className="ml-4 "><Trash2 size={22} /></button> */}
+                    <button
+  type="button"
+  aria-label={`Delete ${product.name} from bag`}
+  onClick={() => onUpdateQuantity(product.id, -quantity)}
+  className=""
+  // className="flex h-9 w-9 items-center justify-center text-[#89766A] transition-colors duration-300 hover:bg-red-50 hover:text-red-700"
+  title="Remove item"
+>
+  <Trash2 size={18} style={{marginLeft: "12px"}}/>
+</button>
                   </div>
                 </div>
               ))}
