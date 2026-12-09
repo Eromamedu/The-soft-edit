@@ -9906,7 +9906,12 @@ async function signOutFromAccount() {
                 <img
                   src={logo}
                   alt="The Soft Edit"
-                  className="h-auto w-[195px] max-w-[52vw] object-contain sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px]"
+                  // className="h-auto w-[195px] max-w-[52vw] object-contain sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px]"
+                  className={`h-auto object-contain transition-all duration-300 ${
+  userName
+    ? "w-[165px] max-w-[44vw] sm:w-[175px] md:w-[205px] lg:w-[235px] xl:w-[255px]"
+    : "w-[195px] max-w-[52vw] sm:w-[205px] sm:max-w-none md:w-[245px] lg:w-[285px] xl:w-[310px]"
+}`}
                   style={{
                     mixBlendMode: "screen",
                     filter: "brightness(1.65) saturate(1.12)",
