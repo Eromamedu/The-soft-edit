@@ -13093,7 +13093,7 @@ const rows: Row[] = [
   ["Pimple patches", "Masks & Treatments", 2100, "journal,notebook,pen", 13, "BESTSELLER"],
     ["NuskiBell Bonnet", "Haircare & Accessories", 4500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Lock-in setting spray", "Makeup & Beauty Accessories", 14300, "journal,notebook,pen", 13, "BESTSELLER"], 
-   ["Della vita knot headband ", "Haircare & Accessories", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Della vita knot headband ", "Haircare & Accessories", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Travel bottleset ", "Accessories", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Hair comb", "Haircare & Accessories", 6700, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Kingeyes makeup spray", "Makeup & Beauty Accessories", 1580, "journal,notebook,pen", 13, "BESTSELLER"],

@@ -9205,6 +9205,7 @@ import {
   Sparkles,
   ShoppingCart,
   X,
+  ChevronDown, LogOut, UserRound,
 } from "lucide-react";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 
