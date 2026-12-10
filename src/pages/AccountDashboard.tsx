@@ -5195,6 +5195,7 @@ function Hero({
     setSearchOpen(false);
 
     setMobileSearchOpen(false);
+    setSearchQuery("");
 
 
 
@@ -5269,6 +5270,7 @@ function Hero({
     setSearchOpen(false);
 
     setMobileSearchOpen(false);
+    setSearchQuery("");
 
 
 
@@ -5902,25 +5904,36 @@ function Hero({
 
                   aria-expanded={mobileSearchOpen}
 
+                  // onClick={() => {
+
+                  //   setMobileSearchOpen((open) => !open);
+
+                  //   setSearchFocused(false);
+
+
+
+                  //   if (!mobileSearchOpen) {
+
+                  //     window.setTimeout(() => {
+
+                  //       mobileSearchRef.current?.focus();
+
+                  //     }, 180);
+
+                  //   }
+
+                  // }}
                   onClick={() => {
+  setMobileSearchOpen((open) => !open);
+  setSearchFocused(false);
+  setSearchQuery("");
 
-                    setMobileSearchOpen((open) => !open);
-
-                    setSearchFocused(false);
-
-
-
-                    if (!mobileSearchOpen) {
-
-                      window.setTimeout(() => {
-
-                        mobileSearchRef.current?.focus();
-
-                      }, 180);
-
-                    }
-
-                  }}
+  if (!mobileSearchOpen) {
+    window.setTimeout(() => {
+      mobileSearchRef.current?.focus();
+    }, 180);
+  }
+}}
 
                   className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[#E9CDA0] transition-colors duration-300 hover:bg-white/10 hover:text-[#FFF9EF] sm:hidden"
 
@@ -6048,17 +6061,25 @@ function Hero({
 
                         aria-label={searchOpen ? "Submit product search" : "Open search"}
 
-                        onClick={() => {
+                        // onClick={() => {
 
-                          if (!searchOpen) {
+                        //   if (!searchOpen) {
 
-                            setSearchOpen(true);
+                        //     setSearchOpen(true);
 
-                            window.setTimeout(() => searchRef.current?.focus(), 180);
+                        //     window.setTimeout(() => searchRef.current?.focus(), 180);
 
-                          }
+                        //   }
 
-                        }}
+                        // }}
+                        onClick={(event) => {
+  if (!searchOpen) {
+    event.preventDefault();   // stops the old search being submitted
+    setSearchQuery("");       // start with an empty box
+    setSearchOpen(true);
+    window.setTimeout(() => searchRef.current?.focus(), 180);
+  }
+}}
 
                         className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors duration-300 ${
 
