@@ -12023,7 +12023,7 @@ import image23 from "../images/IMG-20261115-WA0035.jpg";
 import image24 from "../images/IMG-20261115-WA0036.jpg";
 import image25 from "../images/IMG-20261115-WA0037.jpg";
 import image26 from "../images/IMG-20261115-WA0038.jpg";
-import image27 from "../images/IMG-20261115-WA0039.jpg";
+// import image27 from "../images/IMG-20261115-WA0039.jpg";
 import image28 from "../images/IMG-20261115-WA0040.jpg";
 import image29 from "../images/IMG-20261115-WA0041.jpg";
 import image30 from "../images/IMG-20261115-WA0042.jpg";
@@ -12032,7 +12032,7 @@ import image32 from "../images/IMG-20261115-WA0044.jpg";
 import image33 from "../images/IMG-20261115-WA0045.jpg";
 import image34 from "../images/IMG-20261115-WA0046.jpg";
 import image35 from "../images/IMG-20261115-WA0047.jpg";
-import image36 from "../images/IMG-20261115-WA0048.jpg";
+// import image36 from "../images/IMG-20261115-WA0048.jpg";
 import image37 from "../images/IMG-20261115-WA0049.jpg";
 import image38 from "../images/IMG-20261115-WA0050.jpg";
 import image39 from "../images/IMG-20261115-WA0051.jpg";
@@ -12049,7 +12049,7 @@ import image49 from "../images/IMG-20261115-WA00612.jpg";
 import image50 from "../images/IMG-20261115-WA0062.jpg";
 import image51 from "../images/IMG-20261115-WA0063.jpg";
 // import image52 from "../images/IMG-20261115-WA0064.jpg";
-import image53 from "../images/IMG-20261115-WA0065.jpg";
+// import image53 from "../images/IMG-20261115-WA0065.jpg";
 import image54 from "../images/IMG-20261115-WA0068.jpg";
 import image55 from "../images/books.jpg";
 // import image56 from "../images/IMG-20261117-WA0004.jpg";
@@ -12556,12 +12556,17 @@ image329, image330, image331,
   image11, image12, image14, image15,
   image16, image17, image18, image19, image20,
   image21, image22, image23, image24, image25,
-  image26, image27, image28, image29, image30,
+  image26, 
+//   image27,
+   image28, image29, image30,
   image31, image32, image33, image34, image35,
-  image36, image37, image38, image39, image40,
+//   image36,
+   image37, image38, image39, image40,
   image41, image42, image43, image44, image45,
   image46, image47, image48, image49, image50,
-  image51,  image53, image54, image55, 
+  image51, 
+//    image53,
+   image54, image55, 
   
   // image59,image61, image62, image63, image66, image68,   image75, 
   //  image90,   image94, 
@@ -12939,7 +12944,7 @@ const rows: Row[] = [
         ["Activelle invisible fresh", "Bath & Body", 12990, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Oriflame feminelle moisturizing cream", "Body Care", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove moisturizing cream", "Body Care", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Bobycon cherry blossom", "Bath & Body", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bobycon cherry blossom", "Bath & Body", 8500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Rixos", "Bath & Body", 5300, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dr Teals Aluminium-free deodorant ", "Bath & Body",12000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Dove- men care mineral powder", "Bath & Body", 7200, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -12989,7 +12994,7 @@ const rows: Row[] = [
   ["Cudalie Serum", "Serums", 89300, "serum,dropper", 4, "BESTSELLER"],
   ["Sakura Eye Mask", "Eye Care", 2500, "hyaluronic,serum", 7],
   ["Mint Foot Lotion", "Body Care", 9580, "vitamin,serum", 5],
-  ["Glycolic Body Wash", "Body Wash", 41000, "skincare,bottle", 3],
+//   ["Glycolic Body Wash", "Body Wash", 41000, "skincare,bottle", 3],
   ["Rhode Facial Ceramide", "Serums", 76600, "rose,mist,spray", 15],
 
   // Candles
@@ -13002,7 +13007,7 @@ const rows: Row[] = [
 
   // Home Decor
   ["Fenty  Beauty Lip gloss", "Lip Care", 35999, "ceramic,vase", 6, "THE EDIT"],
-  ["Dried Pampas Bundle", "Home Decor", 165000, "pampas,grass", 12],
+//   ["Dried Pampas Bundle", "Home Decor", 165000, "pampas,grass", 12],
   ["Collagen gel mask", "Masks & Treatments", 25800, "linen,table,runner", 10],
   ["Pore pad", "Masks & Treatments", 39000, "marble,tray", 8],
   ["Perfume Oil", "Home Fragrance", 6500, "botanical,print,frame", 7],
@@ -13026,7 +13031,7 @@ const rows: Row[] = [
   ["Baylis & Harding present boxes", "Accessories", 36900, "bath,tray,bamboo", 7],
   ["Thrill seeker glassy gloss", "Lip Care", 22500, "jade,roller,skincare", 18],
   // ["Silk Scrunchie Set", "Haircare & Accessories", 6200, "silk,scrunchie", 25, "NEW"],
-  ["Premium Incense cones ", "Home Fragrance", 7800, "bath,salts,spa", 14],
+//   ["Premium Incense cones ", "Home Fragrance", 7800, "bath,salts,spa", 14],
   ["Foot Scrub", "Bath & Body", 1000, "journal,notebook,pen", 13, "BESTSELLER"],
 
   // Books
@@ -13098,7 +13103,7 @@ const rows: Row[] = [
   ["Hair comb", "Haircare & Accessories", 6700, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Kingeyes makeup spray", "Makeup & Beauty Accessories", 1580, "journal,notebook,pen", 13, "BESTSELLER"],
   ["Hair Ties", "Haircare & Accessories", 1500, "journal,notebook,pen", 13, "BESTSELLER"],
-  ["Body scrub ", "Bath & Body", 2200, "journal,notebook,pen", 13, "BESTSELLER"],
+  ["Purple brush ", "Bath & Body", 2200, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Feminelle Body-wash", "Body Wash", 12000, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Feminelle Body-wash ", "Body Wash", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
   // ["Feminelle Body-wash ", "Body Wash", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
