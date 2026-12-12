@@ -13153,7 +13153,7 @@ const rows: Row[] = [
         ["Aroma Di Rogito Scented Candle (Let's Misbehave) ", "Candles", 16000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["", "Miscellaneous", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Loyd Warming Juicy Lemon ", "Wellness & Pantry", 7500, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["", "Miscellaneous", 14990, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Blackberry & bay premium incense cones (big)", "Miscellaneous", 7800, "journal,notebook,pen", 13, "BESTSELLER"],
         [" ", "Miscellaneous", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
         [" Calabash candle  ", "Candles", 16900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["", "Miscellaneous", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
