@@ -13016,7 +13016,7 @@ const rows: Row[] = [
   ["Fenty body wash", "Body Wash", 64000, "knit,throw,blanket", 6, "BESTSELLER"],
   ["Sports Armband", "Accessories", 20000, "linen,pillow,bedroom", 12],
   ["Keepsake boxes", "Home Decor", 36900, "velvet,cushion", 15],
-  ["Fenty beauty lig gloss", "Lip Care", 35999, "silk,sleep,mask", 20, "NEW"],
+  ["Fenty beauty lip gloss", "Lip Care", 35999, "silk,sleep,mask", 20, "NEW"],
   ["rhode cream", "Face Creams", 42500, "bath,towel,spa", 9],
 
   // Tableware
@@ -13161,7 +13161,7 @@ const rows: Row[] = [
         ["Loyd Plum & cinnamon", "Wellness & Pantry", 7500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Haute Home Fragrance", "Home Fragrance", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
         [" ", "Miscellaneous", 19600, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["Citronella candle wax 160g ", "Candles", 39000, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Bougie Parafumer Candle ", "Candles", 39000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Room Spray AB (Marshmellow Rose) ", "Home Fragrance", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Aroma Di Rogito Cute Little Rose", "Home Fragrance", 19600, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Citronella candle wax 160g", "Candles", 39000, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -13216,7 +13216,7 @@ const rows: Row[] = [
         ["The book- Surrounded by idiots", "Books & Journals", 18800, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Medicube face brush", "Self-care Accessories", 18930, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Acai berry bath crystals", "Bath & Body", 18100, "journal,notebook,pen", 13, "BESTSELLER"],
-        ["e Deodorant", "Bath & Body", 28900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Activelle Deodorant", "Bath & Body", 12990, "journal,notebook,pen", 13, "BESTSELLER"],
         ["The book- Raising the complete child", "Books & Journals", 10700, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Eyelash Adhesive", "Makeup & Beauty Accessories", 900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["The book- Capri Dolce Vita", "Books & Journals", 12200, "journal,notebook,pen", 15, "BESTSELLER"],
