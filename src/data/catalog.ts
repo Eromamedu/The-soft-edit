@@ -12428,6 +12428,59 @@ import image430 from "../images/IMG-20261205-WA0020.jpg"
 import image431 from "../images/IMG-20261205-WA0022.jpg"
 import image432 from "../images/IMG-20261205-WA0024.jpg"
 import image433 from "../images/IMG-20261205-WA0027.jpg"
+import image434 from "../images/IMG-20261214-WA0005.jpg"
+import image435 from "../images/IMG-20261214-WA0007.jpg"
+import image436 from "../images/IMG-20261214-WA0008.jpg"
+import image437 from "../images/IMG-20261214-WA0009.jpg"
+import image438 from "../images/IMG-20261214-WA0010.jpg"
+import image439 from "../images/IMG-20261214-WA0011.jpg"
+import image440 from "../images/IMG-20261214-WA0012.jpg"
+import image441 from "../images/IMG-20261214-WA0013.jpg"
+import image442 from "../images/IMG-20261214-WA0015.jpg"
+import image443 from "../images/IMG-20261214-WA0016.jpg"
+import image444 from "../images/IMG-20261214-WA0018.jpg"
+import image445 from "../images/IMG-20261214-WA0019.jpg"
+import image446 from "../images/IMG-20261214-WA0020.jpg"
+import image447 from "../images/IMG-20261214-WA0021.jpg"
+import image448 from "../images/IMG-20261214-WA0022.jpg"
+import image449 from "../images/IMG-20261214-WA0023.jpg"
+import image450 from "../images/IMG-20261214-WA0024.jpg"
+import image451 from "../images/IMG-20261214-WA0025.jpg"
+import image452 from "../images/IMG-20261214-WA0026.jpg"
+import image453 from "../images/IMG-20261214-WA0027.jpg"
+import image454 from "../images/IMG-20261214-WA0028.jpg"
+import image455 from "../images/IMG-20261214-WA0049.jpg"
+import image456 from "../images/IMG-20261214-WA0051.jpg"
+import image457 from "../images/IMG-20261214-WA0056.jpg"
+import image458 from "../images/IMG-20261214-WA0061.jpg"
+import image459 from "../images/IMG-20261214-WA0063.jpg"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12529,6 +12582,12 @@ import image433 from "../images/IMG-20261205-WA0027.jpg"
 
 
 const PRODUCT_IMAGES: string[] = [
+image434, image435, image436, image437, image438,
+image439, image440, image441, image442, image443,
+image444, image445, image446, image447, image448,
+image449, image450, image451, image452, image453,
+image454, image455, image456, image457, image458,
+image459,
 image3311, image359,image360, image361, image362, image363,
 image332, image333, image334, image335, image336,
 image337, image338, image339, image340, image341,
@@ -12846,7 +12905,37 @@ const img = (kw: string, id: number, w = 700, h = 880) => {
 type Row = [string, string, number, string, number, string?];
 
 const rows: Row[] = [
-       ["The Spray bottle  ", "Home & decor", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+           ["Woodedn bag ", "Home & decor", 29500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Hat ", "Home & decor", 14500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["The Rop", "Home & decor", 69500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Wool tote bag", "Home & decor", 34000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["QmQ night wear ", "Home & decor", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Gym bag ", "Home & decor", 24000, "journal,notebook,pen", 13, "BESTSELLER"],
+    //    ["The Spra ", "Home & decor", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+           ["The Rop  ", "Home & decor", 69500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Celine paris hat", "Home & decor", 22700, "journal,notebook,pen", 13, "BESTSELLER"],
+              ["Celine paris hat", "Home & decor", 22700, "journal,notebook,pen", 13, "BESTSELLER"],
+    //    ["The Spray bottle  ", "Home & decor", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+       
+       ["The Rop  ", "Home & decor", 69500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["You night wear ", "Home & decor", 21200, "journal,notebook,pen", 13, "BESTSELLER"],
+   ["Orange hat ", "Home & decor", 17600, "journal,notebook,pen", 13, "BESTSELLER"],
+              ["Camisol T-shirt  ", "Home & decor", 22200, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Wool tote bag  ", "Home & decor", 34000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Hat cap  ", "Home & decor", 12500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["The Rop ", "Home & decor", 69500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Church hat ", "Home & decor", 12900, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Brown bag", "Home & decor", 26999, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Wooden hat", "Home & decor", 16400, "journal,notebook,pen", 13, "BESTSELLER"],
+             ["You night wear", "Home & decor", 21200, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Seige bag", "Home & decor", 24600, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Mini Jewelry box", "Home & decor", 14800, "journal,notebook,pen", 13, "BESTSELLER"],
+              ["Aromatherapy candle", "Home & decor", 22000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Night wear", "Home & decor", 18000, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Hat ", "Home & decor", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
+       ["Hat ", "Home & decor", 17900, "journal,notebook,pen", 13, "BESTSELLER"],
+
+    ["The Spray bottle  ", "Home & decor", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
        [" Salt & stone body wash", "Body Wash", 29000, "journal,notebook,pen", 13, "BESTSELLER"],
               [" Byoma hydrating serum", "Serums", 33000, "journal,notebook,pen", 13, "BESTSELLER"],
        ["Tatcha the dewy skin cream", "Face Creams", 130000, "journal,notebook,pen", 13, "BESTSELLER"],
@@ -13155,7 +13244,7 @@ const rows: Row[] = [
         ["Loyd Warming Juicy Lemon ", "Wellness & Pantry", 7500, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Blackberry & bay premium incense cones (big)", "Miscellaneous", 7800, "journal,notebook,pen", 13, "BESTSELLER"],
         [" ", "Miscellaneous", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
-        [" Calabash candle  ", "Candles", 16900, "journal,notebook,pen", 13, "BESTSELLER"],
+        ["Calabash candle", "Candles", 16900, "journal,notebook,pen", 13, "BESTSELLER"],
         ["", "Miscellaneous", 29800, "journal,notebook,pen", 13, "BESTSELLER"],
         ["AB Fragrant Disc ", "Home Fragrance", 12400, "journal,notebook,pen", 13, "BESTSELLER"],
         ["Loyd Plum & cinnamon", "Wellness & Pantry", 7500, "journal,notebook,pen", 13, "BESTSELLER"],
