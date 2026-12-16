@@ -42,7 +42,7 @@ import {
   X,
   ChevronDown, LogOut, UserRound,
 } from "lucide-react";
-import { MessageCircle } from "lucide-react";
+// import { MessageCircle } from "lucide-react";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 import logo from "../src/images/the-soft-edit-logo-b99a62.svg"

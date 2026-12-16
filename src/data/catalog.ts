@@ -716,7 +716,7 @@ const rows: Row[] = [
 //        ["Hat ", "Home & decor", 3500, "journal,notebook,pen", 13, "BESTSELLER"],
 //        ["Hat ", "Home & decor", 17900, "journal,notebook,pen", 13, "BESTSELLER"],
 
-  ["Woodedn bag", "Bags", 29500, "bag", 13, "BESTSELLER"],
+  ["Wooden bag", "Bags", 29500, "bag", 13, "BESTSELLER"],
   ["Hat", "Hats", 14500, "hat", 13, "BESTSELLER"],
   ["The Rop", "Fashion", 69500, "robe", 13, "BESTSELLER"],
   ["Wool tote bag", "Bags", 34000, "bag", 13, "BESTSELLER"],
