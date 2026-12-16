@@ -42,6 +42,7 @@ import {
   X,
   ChevronDown, LogOut, UserRound,
 } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 import logo from "../src/images/the-soft-edit-logo-b99a62.svg"
@@ -1307,6 +1308,8 @@ async function signOutFromAccount() {
           </div>
         )}
       </div>
+
+
     </section>
   );
 }
@@ -2326,7 +2329,7 @@ export function Footer() {
               <div className="flex flex-wrap items-center gap-3">
 
                 <a
-                  href="https://wa.me/234XXXXXXXXXX"
+                  href="https://wa.me/2348126895481"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Chat with The Soft Edit on WhatsApp"
@@ -2592,6 +2595,30 @@ export function Footer() {
         </div>
       </div>
     </footer>
+  );
+}
+
+function FloatingEnquiry() {
+  const href =
+    "https://wa.me/2348126895481?text=Hello%20The%20Soft%20Edit%2C%20I%20have%20an%20enquiry.";
+
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with The Soft Edit on WhatsApp"
+      title="Enquiries? Chat with us"
+      className="group fixed right-0 top-1/2 z-[9998] flex -translate-y-1/2 items-center overflow-hidden rounded-l-full border border-r-0 border-[#D9BE8B]/60 bg-[#30232F] shadow-[0_8px_30px_rgba(30,15,30,0.28)] transition-all duration-300 hover:border-[#D9BE8B] hover:bg-[#4B165C] hover:shadow-[0_12px_35px_rgba(30,15,30,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9BE8B]"
+    >
+      <span className="hidden max-w-0 whitespace-nowrap pl-0 text-[10px] font-semibold tracking-[0.16em] text-[#FFF9EF] opacity-0 transition-all duration-500 ease-out group-hover:max-w-[160px] group-hover:pl-4 group-hover:opacity-100 group-focus-visible:max-w-[160px] group-focus-visible:pl-4 group-focus-visible:opacity-100 sm:block">
+        ENQUIRIES? CHAT WITH US
+      </span>
+
+      <span className="m-1.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#B99A62] text-[#30232F] transition-transform duration-300 group-hover:scale-105 sm:h-11 sm:w-11">
+        <FaWhatsapp size={22} />
+      </span>
+    </a>
   );
 }
 
@@ -3045,6 +3072,7 @@ return (
 
       <StoreFooter go={navigateTo} />
       <WelcomePopup />
+       <FloatingEnquiry />
 
       {authPromptOpen &&
         createPortal(

@@ -38,7 +38,7 @@ import {
 } from "./ui";
 
 export const INSTAGRAM_URL = "https://www.instagram.com/thesoftedit.hq/"; // TODO: replace with the CEO's page
-export const WHATSAPP_URL = "https://wa.me/09113435215";
+export const WHATSAPP_URL = "https://wa.me/08126895481";
 
 /* ================= 1. MOVING STRIP ================= */
 
