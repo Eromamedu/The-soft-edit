@@ -213,7 +213,7 @@ export default function TransferPage({ go }: { go: Go }) {
               onClick={() => window.location.assign("/my-orders")}
               className="mt-4 text-[10px] font-semibold tracking-[0.15em] text-[#4B165C] underline underline-offset-4"
             >
-              GO TO MY ORDER
+              GO TO MY ORDERS
             </button>
           </div>
         )}
