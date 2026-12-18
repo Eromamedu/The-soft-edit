@@ -210,10 +210,10 @@ export default function TransferPage({ go }: { go: Go }) {
             </p>
             <button
               type="button"
-              onClick={() => window.location.assign("/account")}
+              onClick={() => window.location.assign("/my-orders")}
               className="mt-4 text-[10px] font-semibold tracking-[0.15em] text-[#4B165C] underline underline-offset-4"
             >
-              GO TO MY ACCOUNT
+              GO TO MY ORDER
             </button>
           </div>
         )}

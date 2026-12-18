@@ -427,6 +427,8 @@ import {
   RefreshCw,
   ShoppingBag,
   Truck,
+  ChevronDown,
+  ChevronUp
 } from "lucide-react";
 import {
   fetchMyOrders,
@@ -778,7 +780,7 @@ export default function MyOrdersPage({
                         {currency(order.total)}
                       </span>
                       <span className="text-xs text-[#9A8061]">
-                        {isOpen ? "−" : "+"}
+                        {isOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                       </span>
                     </div>
                   </button>
