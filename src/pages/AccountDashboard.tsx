@@ -4010,7 +4010,63 @@ export function Footer() {
 
 //   return "home";
 // }
+function FloatingEnquiry() {
+  const href =
+    "https://wa.me/2348126895481?text=Hello%20The%20Soft%20Edit%2C%20I%20have%20an%20enquiry.";
 
+  return createPortal(
+    <>
+      <style>{`
+        @keyframes softEditFloat {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-8px); }
+        }
+        @keyframes softEditPulse {
+          0% { transform: scale(1); opacity: 0.5; }
+          70%, 100% { transform: scale(1.75); opacity: 0; }
+        }
+        .soft-edit-float { animation: softEditFloat 3.2s ease-in-out infinite; }
+        .soft-edit-pulse { animation: softEditPulse 2.6s ease-out infinite; }
+        .soft-edit-enquiry:hover .soft-edit-float,
+        .soft-edit-enquiry:focus-visible .soft-edit-float {
+          animation-play-state: paused;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .soft-edit-float, .soft-edit-pulse { animation: none !important; }
+        }
+      `}</style>
+
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with The Soft Edit on WhatsApp"
+        className="soft-edit-enquiry group fixed right-3 top-1/2 z-[9998] -translate-y-1/2 focus-visible:outline-none sm:right-6"
+      >
+        <span className="soft-edit-float flex items-center">
+          {/* hover label */}
+          <span
+            className="mr-2 hidden max-w-0 overflow-hidden whitespace-nowrap rounded-full bg-[#30232F] py-0 text-[11px] font-semibold tracking-[0.12em] text-[#FFF9EF] opacity-0 shadow-[0_10px_30px_rgba(30,15,30,0.35)] transition-all duration-300 ease-out group-hover:max-w-[190px] group-hover:border group-hover:border-[#D9BE8B]/60 group-hover:px-4 group-hover:py-3 group-hover:opacity-100 group-focus-visible:max-w-[190px] group-focus-visible:border group-focus-visible:border-[#D9BE8B]/60 group-focus-visible:px-4 group-focus-visible:py-3 group-focus-visible:opacity-100 sm:block"
+          >
+            Chat with us now
+          </span>
+
+          {/* icon */}
+          <span className="relative flex h-12 w-12 shrink-0 items-center justify-center sm:h-14 sm:w-14">
+            <span
+              aria-hidden="true"
+              className="soft-edit-pulse absolute inset-0 rounded-full bg-[#B99A62]"
+            />
+            <span className="relative flex h-full w-full items-center justify-center rounded-full border border-[#F7F2EA]/60 bg-[#B99A62] text-[#30232F] shadow-[0_10px_30px_rgba(30,15,30,0.35)] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#D9BE8B] group-focus-visible:ring-2 group-focus-visible:ring-[#D9BE8B] group-focus-visible:ring-offset-2">
+              <FaWhatsapp size={26} />
+            </span>
+          </span>
+        </span>
+      </a>
+    </>,
+    document.body,
+  );
+}
 /** Maps a URL path to the page key used by App. */
 function resolvePage(fullPath: string): string {
   const path =
@@ -4382,6 +4438,7 @@ return (
         <StoreFooter go={navigateTo} />
       </div>
       <WelcomePopup />
+       <FloatingEnquiry />
 
       {/* KEEP THE SHOPPING BAG AVAILABLE ON BOTH PAGES */}
       <ShoppingBagDrawer
