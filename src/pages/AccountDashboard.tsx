@@ -1934,13 +1934,13 @@ function Hero({
 
                       <>
 
-                        <button type="button" onClick={() => { setMobileMenuOpen(false); onNavigate("/my-account"); }} className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><UserRound size={16} /> My Account</button>
+                        {/* <button type="button" onClick={() => { setMobileMenuOpen(false); onNavigate("/my-account"); }} className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><UserRound size={16} /> My Account</button> */}
 
-                        <button type="button" onClick={() => openAccountDestination("favourites")}  className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><Heart size={16} /> My Favourites</button>
+                        {/* <button type="button" onClick={() => openAccountDestination("favourites")}  className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><Heart size={16} /> My Favourites</button> */}
 
                         {/* <button type="button" onClick={() => openAccountDestination("wishlist")} className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><ShoppingBag size={16} /> My Wish List</button> */}
 
-                        <button type="button" onClick={() => openAccountDestination("orders")} className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><ArrowUpRight size={16} /> My Orders</button>
+                        {/* <button type="button" onClick={() => openAccountDestination("orders")} className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[14px] text-[#FFF9EF] transition-colors hover:bg-white/[0.07] hover:text-[#E9CDA0]"><ArrowUpRight size={16} /> My Orders</button> */}
 
                         <button type="button" onClick={() => void signOutFromAccount()} className="mt-2 flex min-h-11 w-full items-center gap-3 rounded-xl border border-[#D9BE8B]/35 px-3 text-left text-[14px] text-[#E9CDA0] transition-colors hover:bg-white/[0.07]"><LogOut size={16} /> Sign out</button>
 
